@@ -1,15 +1,15 @@
-id: js_support_ticket-53c75fb0-ed69-4d94-8e46-be5b4c70f2c4
+id: js_support_ticket-47c1cbaa-f5af-4e87-be2b-aef6674f43e0
 
 info:
   name: >
-    JS Help Desk – AI-Powered Support & Ticketing System <= 5.0.5 - Missing Authorization
+    JS Help Desk <= 5.0.5 - Unauthenticated Stored Cross-Site Scripting via 'jsticket_message' Parameter
   author: topscoder
   severity: high
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/53c75fb0-ed69-4d94-8e46-be5b4c70f2c4?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/47c1cbaa-f5af-4e87-be2b-aef6674f43e0?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
