@@ -1,15 +1,15 @@
-id: events_manager-234abb7b-c810-489b-98d5-194340afdfb8
+id: events_manager-0f3817e0-08b5-47a6-8190-90273d243fc4
 
 info:
   name: >
-    Events Manager – Calendar, Bookings, Tickets, Appointments and more! <= 7.4.8 - Reflected Cross-Site Scripting
+    Events Manager <= 7.4.10 - Unauthenticated Sensitive Information Exposure to 'format' Parameter
   author: topscoder
-  severity: medium
+  severity: low
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/234abb7b-c810-489b-98d5-194340afdfb8?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/0f3817e0-08b5-47a6-8190-90273d243fc4?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
@@ -18,7 +18,7 @@ info:
     fofa-query: "wp-content/plugins/events-manager/"
     google-query: inurl:"/wp-content/plugins/events-manager/"
     shodan-query: 'http.html:"wp-content/plugins/events-manager/"'
-  tags: cve,wordpress,wp-plugin,events-manager,medium,candidate
+  tags: cve,wordpress,wp-plugin,events-manager,low,candidate
 
 http:
   - method: GET
@@ -48,4 +48,4 @@ http:
 
       - type: dsl
         dsl:
-          - compare_versions(version, '<= 7.4.8')
+          - compare_versions(version, '<= 7.4.10')

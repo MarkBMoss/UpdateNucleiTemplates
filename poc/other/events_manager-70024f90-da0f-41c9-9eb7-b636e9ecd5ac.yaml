@@ -1,15 +1,15 @@
-id: events_manager-5856ff11-7c9a-4f0f-99f1-b839c2f847e1
+id: events_manager-70024f90-da0f-41c9-9eb7-b636e9ecd5ac
 
 info:
   name: >
-    Events Manager – Calendar, Bookings, Tickets, Appointments and more! <= 7.4.6 - Authenticated (Subscriber+) SQL Injection
+    Events Manager <= 7.4.6 - Authenticated (Subscriber+) SQL Injection via 'scope[name]' Parameter
   author: topscoder
   severity: low
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/5856ff11-7c9a-4f0f-99f1-b839c2f847e1?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/70024f90-da0f-41c9-9eb7-b636e9ecd5ac?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
