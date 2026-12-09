@@ -1,15 +1,15 @@
-id: wpdatatables-da533426-16bf-4eef-b113-c41b256952e6
+id: wpdatatables-35d37264-d5fc-4853-9076-8a02ff88954c
 
 info:
   name: >
-    wpDataTables (Premium) <= 7.3.6 - Unauthenticated SQL Injection
+    wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts (Premium) <= 7.3.6 - Unauthenticated SQL Injection via `table` Parameter
   author: topscoder
   severity: critical
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/da533426-16bf-4eef-b113-c41b256952e6?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/35d37264-d5fc-4853-9076-8a02ff88954c?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
