@@ -1,15 +1,15 @@
-id: wp_media_folder-fa2c3403-49c4-45ee-ad92-e43cf657a194
+id: wp_media_folder-85a5c780-edab-4e9e-bde7-2fac88b1d517
 
 info:
   name: >
-    WP Media folder <= 6.2.8 - Authenticated (Subscriber+) SQL Injection
+    WP Media folder <= 6.2.8 - Reflected Cross-Site Scripting via 'plugins_url' Parameter
   author: topscoder
-  severity: low
+  severity: medium
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/fa2c3403-49c4-45ee-ad92-e43cf657a194?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/85a5c780-edab-4e9e-bde7-2fac88b1d517?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
@@ -18,7 +18,7 @@ info:
     fofa-query: "wp-content/plugins/wp-media-folder/"
     google-query: inurl:"/wp-content/plugins/wp-media-folder/"
     shodan-query: 'http.html:"wp-content/plugins/wp-media-folder/"'
-  tags: cve,wordpress,wp-plugin,wp-media-folder,low,candidate
+  tags: cve,wordpress,wp-plugin,wp-media-folder,medium,candidate
 
 http:
   - method: GET

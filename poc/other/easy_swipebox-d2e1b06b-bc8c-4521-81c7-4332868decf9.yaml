@@ -1,15 +1,15 @@
-id: easy_swipebox-18bef931-3c11-49a2-9355-05c99778ff6f
+id: easy_swipebox-d2e1b06b-bc8c-4521-81c7-4332868decf9
 
 info:
   name: >
-    Easy SwipeBox <= 1.1.2 - Unauthenticated Stored DOM-Based Cross-Site Scripting via Comment Link Title Attribute
+    Easy SwipeBox <= 1.1.2 - Unauthenticated Stored Cross-Site Scripting via Comment Link 'href' Attribute
   author: topscoder
   severity: high
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/18bef931-3c11-49a2-9355-05c99778ff6f?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/d2e1b06b-bc8c-4521-81c7-4332868decf9?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 

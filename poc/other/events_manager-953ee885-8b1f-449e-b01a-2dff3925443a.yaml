@@ -1,15 +1,15 @@
-id: events_manager-791ec8eb-bbf6-4571-89ca-1c57b3664156
+id: events_manager-953ee885-8b1f-449e-b01a-2dff3925443a
 
 info:
   name: >
-    Events Manager <= 7.4.3 - Insecure Direct Object Reference to Authenticated (Author+) Arbitrary Modification via 'id'/'attachment_id' Parameter
+    Events Manager <= 7.4.3 - Missing Authorization to Account Takeover via OAuth Consent Screen Redirect URI Concealment (client_name Parameter)
   author: topscoder
-  severity: low
+  severity: high
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/791ec8eb-bbf6-4571-89ca-1c57b3664156?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/953ee885-8b1f-449e-b01a-2dff3925443a?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
@@ -18,7 +18,7 @@ info:
     fofa-query: "wp-content/plugins/events-manager/"
     google-query: inurl:"/wp-content/plugins/events-manager/"
     shodan-query: 'http.html:"wp-content/plugins/events-manager/"'
-  tags: cve,wordpress,wp-plugin,events-manager,low,candidate
+  tags: cve,wordpress,wp-plugin,events-manager,high,candidate
 
 http:
   - method: GET

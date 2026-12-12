@@ -1,31 +1,31 @@
-id: zombify-ef9010e3-f060-4bef-b62b-4a648f5e5577
+id: wp_email-6e524a0b-1fbd-4b1f-b11e-101f96a962af
 
 info:
   name: >
-    Zombify <= 1.7.5 - Authenticated (Subscriber+) Path Traversal to Arbitrary File Read
+    WP-EMail <= 3.0.1 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'wp-email-title' Post Meta
   author: topscoder
   severity: low
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/ef9010e3-f060-4bef-b62b-4a648f5e5577?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/6e524a0b-1fbd-4b1f-b11e-101f96a962af?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
     cve-id: 
   metadata:
-    fofa-query: "wp-content/plugins/zombify/"
-    google-query: inurl:"/wp-content/plugins/zombify/"
-    shodan-query: 'http.html:"wp-content/plugins/zombify/"'
-  tags: cve,wordpress,wp-plugin,zombify,low,candidate
+    fofa-query: "wp-content/plugins/wp-email/"
+    google-query: inurl:"/wp-content/plugins/wp-email/"
+    shodan-query: 'http.html:"wp-content/plugins/wp-email/"'
+  tags: cve,wordpress,wp-plugin,wp-email,low,candidate
 
 http:
   - method: GET
     redirects: true
     max-redirects: 3
     path:
-      - "{{BaseURL}}/wp-content/plugins/zombify/readme.txt"
+      - "{{BaseURL}}/wp-content/plugins/wp-email/readme.txt"
 
     extractors:
       - type: regex
@@ -43,9 +43,9 @@ http:
 
       - type: word
         words:
-          - "zombify"
+          - "wp-email"
         part: body
 
       - type: dsl
         dsl:
-          - compare_versions(version, '<= 1.7.5')
+          - compare_versions(version, '<= 3.0.1')
