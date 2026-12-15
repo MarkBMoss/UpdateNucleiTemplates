@@ -4,20 +4,20 @@ UpdateNucleiTemplates，每日更新
 这个项目是一个 Python 脚本，用于批量克隆 GitHub 项目，获取 Nuclei Templates，并将 POC 按类别分类存放到文件夹中。同时，使用 GitHub Action 每日自动运行脚本。
 # POC 详情统计
 
-> **当前项目 POC 更新时间：**`2026-12-14 05:27`
+> **当前项目 POC 更新时间：**`2026-12-15 11:53`
 
 | ID | 标签      | 数量 | 目录       | 数量 | 严重性   | 数量 |
 |:---| :-------- | :--- | :--------- | :--- | :------- | :--- |
-| 1 | cve | 85825 | other | 55961 | medium | 34381 |
-| 2 | wordpress | 79447 | cve | 40941 | low | 30534 |
-| 3 | wp-plugin | 73120 | wordpress | 6223 | info | 26087 |
-| 4 | candidate | 35962 | sql | 5894 | high | 25139 |
-| 5 | low | 28423 | auth | 4876 | critical | 13703 |
-| 6 | medium | 25783 | detect | 1835 | unknown | 140 |
-| 7 | tech | 17541 | microsoft | 1512 | informative | 18 |
-| 8 | detect | 16665 | remote_code_execution | 1139 | hight | 16 |
-| 9 | high | 14874 | sql_injection | 1030 | meduim | 5 |
-| 10 | service | 13828 | api | 972 | cretical | 3 |
+| 1 | cve | 85232 | other | 56489 | medium | 34327 |
+| 2 | wordpress | 78815 | cve | 40304 | low | 30504 |
+| 3 | wp-plugin | 73093 | wordpress | 7507 | info | 26220 |
+| 4 | candidate | 35642 | sql | 4186 | high | 25119 |
+| 5 | low | 28428 | auth | 3437 | critical | 13415 |
+| 6 | medium | 25634 | detect | 2593 | unknown | 149 |
+| 7 | tech | 17598 | microsoft | 1509 | meduim | 19 |
+| 8 | detect | 16691 | remote_code_execution | 1378 | informative | 18 |
+| 9 | high | 14759 | api | 1164 | hight | 15 |
+| 10 | service | 13829 | web | 1130 | cretical | 4 |
 
 **81 个目录，44572 个文件**
 ## 如何使用
