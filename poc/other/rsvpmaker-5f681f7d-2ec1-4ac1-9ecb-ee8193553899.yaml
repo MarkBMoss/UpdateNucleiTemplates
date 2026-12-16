@@ -1,31 +1,31 @@
-id: apimo-d33437b9-e3c7-4e77-a439-22eb890e2ede
+id: rsvpmaker-5f681f7d-2ec1-4ac1-9ecb-ee8193553899
 
 info:
   name: >
-    Apimo Connector <= 2.6.3.1 - Cross-Site Request Forgery to Settings Update
+    RSVPMaker <= 12.3.7 - Unauthenticated Arbitrary Option Update
   author: topscoder
-  severity: medium
+  severity: low
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/d33437b9-e3c7-4e77-a439-22eb890e2ede?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/5f681f7d-2ec1-4ac1-9ecb-ee8193553899?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
     cve-id: 
   metadata:
-    fofa-query: "wp-content/plugins/apimo/"
-    google-query: inurl:"/wp-content/plugins/apimo/"
-    shodan-query: 'http.html:"wp-content/plugins/apimo/"'
-  tags: cve,wordpress,wp-plugin,apimo,medium,candidate
+    fofa-query: "wp-content/plugins/rsvpmaker/"
+    google-query: inurl:"/wp-content/plugins/rsvpmaker/"
+    shodan-query: 'http.html:"wp-content/plugins/rsvpmaker/"'
+  tags: cve,wordpress,wp-plugin,rsvpmaker,low,candidate
 
 http:
   - method: GET
     redirects: true
     max-redirects: 3
     path:
-      - "{{BaseURL}}/wp-content/plugins/apimo/readme.txt"
+      - "{{BaseURL}}/wp-content/plugins/rsvpmaker/readme.txt"
 
     extractors:
       - type: regex
@@ -43,9 +43,9 @@ http:
 
       - type: word
         words:
-          - "apimo"
+          - "rsvpmaker"
         part: body
 
       - type: dsl
         dsl:
-          - compare_versions(version, '<= 2.6.3.1')
+          - compare_versions(version, '<= 12.3.7')

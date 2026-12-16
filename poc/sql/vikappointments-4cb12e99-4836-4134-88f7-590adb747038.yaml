@@ -1,15 +1,15 @@
-id: vikappointments-cfa2b236-c0aa-4c6d-ab47-887262e28adb
+id: vikappointments-4cb12e99-4836-4134-88f7-590adb747038
 
 info:
   name: >
-    VikAppointments Services Booking Calendar <= 1.2.24 - Unauthenticated Arbitrary File Upload to Remote Code Execution via 'media.dropupload' and 'configuration.mailpreview' AJAX Tasks
+    VikAppointments Services Booking Calendar <= 1.2.24 - Unauthenticated Arbitrary File Read via 'vikappointments' AJAX Action
   author: topscoder
-  severity: critical
+  severity: low
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/cfa2b236-c0aa-4c6d-ab47-887262e28adb?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/4cb12e99-4836-4134-88f7-590adb747038?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
@@ -18,7 +18,7 @@ info:
     fofa-query: "wp-content/plugins/vikappointments/"
     google-query: inurl:"/wp-content/plugins/vikappointments/"
     shodan-query: 'http.html:"wp-content/plugins/vikappointments/"'
-  tags: cve,wordpress,wp-plugin,vikappointments,critical,candidate
+  tags: cve,wordpress,wp-plugin,vikappointments,low,candidate
 
 http:
   - method: GET

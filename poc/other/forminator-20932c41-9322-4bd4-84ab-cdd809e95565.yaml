@@ -1,31 +1,31 @@
-id: baqend-541f227f-2e17-4209-b440-fb94892e572f
+id: forminator-20932c41-9322-4bd4-84ab-cdd809e95565
 
 info:
   name: >
-    Speed Kit <= 2.0.2 - Missing Authorization
+    Forminator Forms <= 1.58.6 - Unauthenticated Stored Cross-Site Scripting via Post Data Field
   author: topscoder
   severity: high
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/541f227f-2e17-4209-b440-fb94892e572f?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/20932c41-9322-4bd4-84ab-cdd809e95565?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
     cve-id: 
   metadata:
-    fofa-query: "wp-content/plugins/baqend/"
-    google-query: inurl:"/wp-content/plugins/baqend/"
-    shodan-query: 'http.html:"wp-content/plugins/baqend/"'
-  tags: cve,wordpress,wp-plugin,baqend,high,candidate
+    fofa-query: "wp-content/plugins/forminator/"
+    google-query: inurl:"/wp-content/plugins/forminator/"
+    shodan-query: 'http.html:"wp-content/plugins/forminator/"'
+  tags: cve,wordpress,wp-plugin,forminator,high,candidate
 
 http:
   - method: GET
     redirects: true
     max-redirects: 3
     path:
-      - "{{BaseURL}}/wp-content/plugins/baqend/readme.txt"
+      - "{{BaseURL}}/wp-content/plugins/forminator/readme.txt"
 
     extractors:
       - type: regex
@@ -43,9 +43,9 @@ http:
 
       - type: word
         words:
-          - "baqend"
+          - "forminator"
         part: body
 
       - type: dsl
         dsl:
-          - compare_versions(version, '<= 2.0.2')
+          - compare_versions(version, '<= 1.58.6')
