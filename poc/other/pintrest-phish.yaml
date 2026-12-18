@@ -8,9 +8,8 @@ info:
     A pinterest phishing website was detected
   reference:
     - https://pinterest.com
-  metadata:
-    max-request: 1
-  tags: phishing,pinterest,osint,discovery
+  tags: phishing,pinterest,osint
+
 http:
   - method: GET
     path:
@@ -36,4 +35,4 @@ http:
       - type: dsl
         dsl:
           - '!contains(host,"pinterest.com")'
-# digest: 490a00463044022048a280237451320bc61cdd1a9c84424d04a509e0564ec9903f2c895650038af702202686ebafa062727f0d08ac731f491ab037ffa1e4ed00a4c0697bec48f1acd697:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022100926a2b8e90abc6569c9e6e19e62c86660ec4acedabc4a10beef6260bf78b395e0220535d6e66ca67b69e38ae0d953b0888adf8fa0c9b0fc735181e27ea23728d62b0:922c64590222798bb761d5b6d8e72950
