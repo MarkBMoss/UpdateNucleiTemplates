@@ -641,7 +641,7 @@
 ./poc/apache/apache-pinot-controller-api-anonymous-tables.yaml
 ./poc/apache/apache-polaris-metrics-exposure.yaml
 ./poc/apache/apache-ranger.yaml
-./poc/apache/apache-redmine-rce_3.yaml
+./poc/apache/apache-redmine-rce.yaml
 ./poc/apache/apache-rocketmq-broker-unauth.yaml
 ./poc/apache/apache-rocketmq-broker-unauth_1.yaml
 ./poc/apache/apache-rocketmq-broker-unauth_2.yaml
@@ -14067,7 +14067,7 @@
 ./poc/aws/ec2-detection-7162_1.yaml
 ./poc/aws/ec2-detection-7163.yaml
 ./poc/aws/ec2-detection-7163_1.yaml
-./poc/aws/ec2-detection_1.yaml
+./poc/aws/ec2-detection_1_1.yaml
 ./poc/aws/ec2-detection_2.yaml
 ./poc/aws/ec2-detection_3.yaml
 ./poc/aws/ec2-imdsv2.yaml
@@ -17899,7 +17899,6 @@
 ./poc/cross_site_request_forgery/csrfguard-detect_1.yaml
 ./poc/cross_site_request_forgery/csrfguard-detect_2.yaml
 ./poc/cross_site_request_forgery/csrfguard-detect_3.yaml
-./poc/cross_site_request_forgery/django-debug-exposure-csrf.yaml
 ./poc/cross_site_request_forgery/drupal_module-cloud-csrf.yaml
 ./poc/cross_site_request_forgery/hidden-csrf-token.yaml
 ./poc/cross_site_request_forgery/hidden-csrf-token_3.yaml
@@ -51598,6 +51597,7 @@
 ./poc/cve/CVE-2019-19781_8.yaml
 ./poc/cve/CVE-2019-19822.yaml
 ./poc/cve/CVE-2019-19822_7.yaml
+./poc/cve/CVE-2019-19823.yaml
 ./poc/cve/CVE-2019-19823_8.yaml
 ./poc/cve/CVE-2019-19824-4052.yaml
 ./poc/cve/CVE-2019-19824.yaml
@@ -54693,7 +54693,6 @@
 ./poc/cve/CVE-2020-24877.yaml
 ./poc/cve/CVE-2020-24881.yaml
 ./poc/cve/CVE-2020-24900.yaml
-./poc/cve/CVE-2020-24901.yaml
 ./poc/cve/CVE-2020-24902.yaml
 ./poc/cve/CVE-2020-24902_1.yaml
 ./poc/cve/CVE-2020-24902_3.yaml
@@ -63898,6 +63897,7 @@
 ./poc/cve/CVE-2021-32305_3.yaml
 ./poc/cve/CVE-2021-32305_4.yaml
 ./poc/cve/CVE-2021-3239.yaml
+./poc/cve/CVE-2021-32478.yaml
 ./poc/cve/CVE-2021-32605.yaml
 ./poc/cve/CVE-2021-32615.yaml
 ./poc/cve/CVE-2021-32618-6139.yaml
@@ -93741,6 +93741,7 @@
 ./poc/cve/CVE-2023-4216-woo_orders_tracking-5a62e8b2-7606-4842-8be5-dff8634539d0.yaml
 ./poc/cve/CVE-2023-4216.yaml
 ./poc/cve/CVE-2023-4216_2.yaml
+./poc/cve/CVE-2023-4220.yaml
 ./poc/cve/CVE-2023-4220_1.yaml
 ./poc/cve/CVE-2023-4220_2.yaml
 ./poc/cve/CVE-2023-42268.yaml
@@ -110805,6 +110806,7 @@
 ./poc/cve/CVE-2024-2729-otter_blocks-f838dbc9-b31e-46c6-b615-4e8ece9a9cfc.yaml
 ./poc/cve/CVE-2024-2729.yaml
 ./poc/cve/CVE-2024-27292.yaml
+./poc/cve/CVE-2024-27292_1.yaml
 ./poc/cve/CVE-2024-2729_2.yaml
 ./poc/cve/CVE-2024-27316.yaml
 ./poc/cve/CVE-2024-2732-9d655b618953c1afda60e6f30252668e.yaml
@@ -121192,6 +121194,7 @@
 ./poc/cve/CVE-2024-4535_1.yaml
 ./poc/cve/CVE-2024-45388.yaml
 ./poc/cve/CVE-2024-45388_1.yaml
+./poc/cve/CVE-2024-45409.yaml
 ./poc/cve/CVE-2024-4541-a13821acc4717443a1924b4c9fcddcab.yaml
 ./poc/cve/CVE-2024-4541-custom_product_list_table-4c046e0c-32d2-47d1-9890-d05d69217161.yaml
 ./poc/cve/CVE-2024-4541.yaml
@@ -123130,6 +123133,7 @@
 ./poc/cve/CVE-2024-5084_1.yaml
 ./poc/cve/CVE-2024-5084_2.yaml
 ./poc/cve/CVE-2024-5084_3.yaml
+./poc/cve/CVE-2024-5084_4.yaml
 ./poc/cve/CVE-2024-5085-aa933f2dc00422d1aa57c15a8597c0ff.yaml
 ./poc/cve/CVE-2024-5085-hash_form-0166a2b2-24e2-4dd6-8842-d3e8dd7bb0dc.yaml
 ./poc/cve/CVE-2024-5085.yaml
@@ -157088,6 +157092,7 @@
 ./poc/cve/CVE-2026-6495-ajax_load_more-1baa699e-b071-490c-b932-2dea603165e1.yaml
 ./poc/cve/CVE-2026-6495.yaml
 ./poc/cve/CVE-2026-6498-restaurant_reservations-8ee08aac-7bcc-4809-a5aa-7b95ed736f19.yaml
+./poc/cve/CVE-2026-65014.yaml
 ./poc/cve/CVE-2026-6504-royal_elementor_addons-ed86e902-7637-481d-9005-7025187ba200.yaml
 ./poc/cve/CVE-2026-6506-infusedwoopro-6363b693-91b8-41cb-b13a-df6fdf9402c5.yaml
 ./poc/cve/CVE-2026-6510-infusedwoopro-08cb8ba1-1976-438b-8e0b-0a8be08aad6c.yaml
@@ -167138,6 +167143,7 @@
 ./poc/debug/django-debug-exposure-7029.yaml
 ./poc/debug/django-debug-exposure-7030.yaml
 ./poc/debug/django-debug-exposure-7031.yaml
+./poc/debug/django-debug-exposure-csrf.yaml
 ./poc/debug/django-debug-exposure.yaml
 ./poc/debug/django-debug-toolbar.yaml
 ./poc/debug/django-debug-v2.yaml
@@ -214765,6 +214771,7 @@
 ./poc/other/catch_themes_demo_import-c7f10f62-98cf-4629-9a48-59a42490276d.yaml
 ./poc/other/catch_under_construction-ba5656b9-615d-4764-974a-301d3dd748e8.yaml
 ./poc/other/catchclaw.example.yaml
+./poc/other/catchclaw.plugin.example.yaml
 ./poc/other/catchers-helpdesk-09712df89f849ba85b08f5f0deb0865b.yaml
 ./poc/other/catchers-helpdesk.yaml
 ./poc/other/catchers-helpdesk_1.yaml
