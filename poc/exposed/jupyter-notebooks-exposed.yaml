@@ -3,20 +3,19 @@ id: jupyter-notebooks-exposed
 info:
   name: Jupyter notebooks exposed to reading and writing
   author: johnk3r
-  severity: high
+  severity: High
   reference:
     - https://blog.aquasec.com/python-ransomware-jupyter-notebook
   metadata:
-    max-request: 1
     shodan-query: title:"Home Page - Select or create a notebook"
   tags: jupyter,misconfig
 
-http:
+requests:
   - method: GET
     path:
       - "{{BaseURL}}"
 
-    host-redirects: true
+    redirects: true
     max-redirects: 1
     matchers-condition: and
     matchers:

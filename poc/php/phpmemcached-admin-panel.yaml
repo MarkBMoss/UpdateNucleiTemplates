@@ -8,7 +8,7 @@ info:
     max-request: 1
     verified: true
     shodan-query: title:"phpMemcachedAdmin"
-  tags: phpmemcached,exposure,misconfig
+  tags: php,admin
 
 http:
   - method: GET

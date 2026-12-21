@@ -6,7 +6,7 @@ info:
   severity: critical
   description: Apache Rocketmq Unauthenticated Access.
   reference:
-  tags: network,rocketmq,broker,apache,unauth
+  tags: network,apache
 
 network:
   - inputs:

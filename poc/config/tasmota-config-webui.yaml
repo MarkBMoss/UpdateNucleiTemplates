@@ -4,13 +4,9 @@ info:
   name: Tasmota Configuration Exposure
   author: ritikchaddha
   severity: medium
-  reference:
-    - https://github.com/arendst/Tasmota
+  tags: panel,config
   metadata:
     max-request: 1
-    verified: true
-    shodan-query: title:"Tasmota"
-  tags: misconfig,tasmota,exposure,config
 
 http:
   - method: GET

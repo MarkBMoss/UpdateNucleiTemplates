@@ -1,15 +1,19 @@
-version: "{build}"
-
-clone_folder: c:\gopath\src\github.com\akrylysov/pogreb
-
+version: "build-{branch}-{build}"
+image: Visual Studio 2015
+clone_folder: c:\gopath\src\github.com\hashicorp\hcl
 environment:
   GOPATH: c:\gopath
-
+init:
+  - git config --global core.autocrlf false
 install:
-  - echo %PATH%
-  - echo %GOPATH%
-  - go version
-  - go env
+- cmd: >-
+    echo %Path%
+
+    go version
+
+    go env
+
+    go get -t ./...
 
 build_script:
-  - go test -v ./...
+- cmd: go test -v ./...

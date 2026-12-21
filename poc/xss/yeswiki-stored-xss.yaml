@@ -13,12 +13,11 @@ info:
     cvss-score: 7.2
     cwe-id: CWE-79
   metadata:
-    max-request: 2
     verified: true
     shodan-query: http.html:"yeswiki"
   tags: yeswiki,xss,stored,huntr
 
-http:
+requests:
   - raw:
       - |
         POST /?BazaR&vue=saisir&action=saisir_fiche&id=2 HTTP/1.1

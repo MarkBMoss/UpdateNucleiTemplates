@@ -5,12 +5,11 @@ info:
   author: DhiyaneshDk
   severity: medium
   metadata:
-    max-request: 2
     verified: true
     shodan-query: html:"azure-pipelines.yml"
-  tags: config,exposure,azure,microsoft,cloud,devops,files
+  tags: config,exposure,azure,microsoft,cloud,devops
 
-http:
+requests:
   - method: GET
     path:
       - "{{BaseURL}}/.azure-pipelines.yml"

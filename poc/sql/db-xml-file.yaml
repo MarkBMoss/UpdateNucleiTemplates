@@ -10,14 +10,15 @@ info:
     cvss-score: 5.3
     cwe-id: CWE-200
   metadata:
-    max-request: 1
+    max-request: 2
     verified: true
-  tags: misconfig,db,files,exposure
+  tags: generic
 
 http:
   - method: GET
     path:
       - "{{BaseURL}}/db.xml"
+      - "{{BaseURL}}/database.xml"
 
     host-redirects: true
     max-redirects: 2
@@ -34,5 +35,3 @@ http:
       - type: status
         status:
           - 200
-
-# Enhanced by md on 2023/03/07

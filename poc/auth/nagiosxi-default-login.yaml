@@ -12,8 +12,8 @@ info:
     cvss-score: 9.8
     cwe-id: CWE-1391
   metadata:
-    max-request: 6
-    verified: true
+    max-request: 9
+    verified: "true"
     shodan-query: title:"Nagios XI"
   tags: nagios,nagiosxi,default-login
 
@@ -38,9 +38,11 @@ http:
       username:
         - nagiosadmin
         - root
+        - admin
       password:
         - nagiosadmin
         - nagiosxi
+        - admin
     attack: pitchfork
 
     stop-at-first-match: true

@@ -5,18 +5,25 @@ info:
   author: DhiyaneshDK
   severity: info
   metadata:
-    max-request: 2
     verified: true
+    max-request: 2
     google-query: intitle:"index of" "properties.ini"
-  tags: symfony,exposure,files
+  tags: symfony,php,generic,config
 
 http:
   - method: GET
     path:
       - '{{BaseURL}}/properties.ini'
+      - '{{BaseURL}}/properties.ini~'
+      - '{{BaseURL}}/properties.ini.old'
+      - '{{BaseURL}}/properties.ini.bak'
+      - '{{BaseURL}}/config/properties~'
       - '{{BaseURL}}/config/properties.ini'
+      - '{{BaseURL}}/config/properties.old'
+      - '{{BaseURL}}/config/properties.bak'
 
     stop-at-first-match: true
+
     matchers-condition: and
     matchers:
       - type: word

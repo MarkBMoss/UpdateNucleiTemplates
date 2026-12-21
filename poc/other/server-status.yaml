@@ -12,15 +12,17 @@ info:
     cvss-score: 0.0
     cwe-id: CWE-200
   metadata:
-    max-request: 1
+    max-request: 3
     verified: true
     shodan-query: title:"ServerStatus"
-  tags: misconfig,serverstatus
+  tags: exposed,apache,generic
 
 http:
   - method: GET
     path:
       - '{{BaseURL}}'
+      - '{{BaseURL}}/server-status'
+      - '{{BaseURL}}/server-info'
 
     matchers-condition: and
     matchers:
@@ -28,6 +30,9 @@ http:
         part: body
         words:
           - '<title>ServerStatus</title>'
+          - '<title>Apache Status</title>'
+          - '<title>Server Information</title>'
+        condition: or
 
       - type: word
         part: header
@@ -37,5 +42,3 @@ http:
       - type: status
         status:
           - 200
-
-# Enhanced by md on 2023/02/06

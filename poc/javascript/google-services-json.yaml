@@ -9,7 +9,7 @@ info:
     max-request: 3
     verified: true
     google-query: intitle:"index of" "google-services.json"
-  tags: google,cloud,exposure,files
+  tags: cloud,generic,config
 
 http:
   - method: GET

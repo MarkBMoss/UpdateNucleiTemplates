@@ -9,7 +9,7 @@ info:
   metadata:
     max-request: 1
     verified: true
-  tags: atom,exposure,config,files
+  tags: generic,config-files
 
 http:
   - method: GET

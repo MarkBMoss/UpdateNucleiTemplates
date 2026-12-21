@@ -1,25 +1,18 @@
 id: ovpn-config-exposed
 
 info:
-  name: OVPN Configuration Download Page - Detect
+  name: OVPN Config Download
   author: tess
   severity: low
-  description: OVPS configuration download page was detected.
-  classification:
-    cwe-id: CWE-200
+  tags: config,exposed,generic
   metadata:
     max-request: 1
-    verified: true
-    shodan-query: http.title:"OVPN Config Download"
-  tags: config,ovpn,exposure
 
 http:
   - method: GET
     path:
       - '{{BaseURL}}'
-
-    host-redirects: true
-    max-redirects: 2
+      
     matchers-condition: and
     matchers:
       - type: word
@@ -28,9 +21,8 @@ http:
           - 'OVPN Config Download'
           - 'Config List'
         condition: and
+        case-insensitive: true
 
       - type: status
         status:
           - 200
-
-# Enhanced by md on 2023/02/22

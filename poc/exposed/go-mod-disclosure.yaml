@@ -4,11 +4,12 @@ info:
   name: Go.mod Disclosure
   author: DhiyaneshDk
   severity: low
+  description: go.mod internal file is exposed.
   metadata:
-    max-request: 1
     verified: true
+    max-request: 1
     shodan-query: html:"go.mod"
-  tags: exposure,files,go
+  tags: dependency,config
 
 http:
   - method: GET

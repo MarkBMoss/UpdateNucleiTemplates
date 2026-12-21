@@ -1,27 +1,20 @@
 id: rollup-js-config
 
 info:
-  name: Rollup.js Configuration - Detect
+  name: Rollup.js Configuration Exposure
   author: DhiyaneshDK
   severity: info
-  description: Rollup configuration was detected.
-  reference:
-    - https://rollup.docschina.org/guide/en/#configuration-files
-  classification:
-    cvss-metrics: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N
-    cvss-score: 0.0
-    cwe-id: CWE-200
+  tags: generic,config
   metadata:
-    max-request: 1
-    verified: true
-    shodan-query: html:"rollup.config.js"
-  tags: exposure,devops,cicd,rollupjs
+    max-request: 3
 
 http:
   - method: GET
     path:
       - '{{BaseURL}}/rollup.config.js'
-
+      - '{{BaseURL}}/js/rollup.config.js'
+      - '{{BaseURL}}/static/rollup.config.js'
+      
     matchers-condition: and
     matchers:
       - type: word
@@ -34,5 +27,3 @@ http:
       - type: status
         status:
           - 200
-
-# Enhanced by mp on 2023/02/05

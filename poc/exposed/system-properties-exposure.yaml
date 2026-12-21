@@ -8,8 +8,8 @@ info:
     max-request: 1
     verified: true
     shodan-query: title:"System Properties"
-  tags: misconfig,system,exposure
-
+  tags: java,config,generic
+  
 http:
   - method: GET
     path:
@@ -23,7 +23,21 @@ http:
           - "System Properties:"
           - "Environment Variables:"
         condition: and
+        case-insensitive: true
 
+      - type: word
+        part: header
+        words:
+          - "text/plain"
+          - "bytes"
+        
+      - type: word
+        part: header
+        words:
+          - "text/html"
+        negative: true
+        
       - type: status
         status:
           - 200
+          - 206

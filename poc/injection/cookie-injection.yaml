@@ -1,0 +1,41 @@
+id: cookie-injection
+
+info:
+  name: Parameter based cookie injection
+  author: pdteam
+  severity: info
+  reference:
+    - https://www.invicti.com/blog/web-security/understanding-cookie-poisoning-attacks/
+    - https://docs.imperva.com/bundle/on-premises-knowledgebase-reference-guide/page/cookie_injection.htm
+  tags: fuzzing-req-cookie,fuzzing-req,fuzzing-req-crlf,crlf,dast
+
+variables:
+  first: "cookie_injection"
+
+http:
+  - pre-condition:
+      - type: dsl
+        dsl:
+          - 'method == "GET"'
+          - '!contains(path, ".js")'
+          - '!contains(path, ".css")'
+          - '!contains(path, ".png")'
+          - '!contains(path, ".jpg")'
+          - '!contains(path, ".gif")'
+        condition: and
+
+    payloads:
+      reflection:
+        - "{{first}}"
+
+    fuzzing:
+      - part: query
+        type: postfix
+        fuzz:
+          - "{{reflection}}"
+
+    matchers:
+      - type: regex
+        part: header
+        regex:
+          - '(?m)(?i)(^set-cookie.*cookie_injection.*)'

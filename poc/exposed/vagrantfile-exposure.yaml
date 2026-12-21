@@ -5,12 +5,11 @@ info:
   author: DhiyaneshDk
   severity: low
   metadata:
-    max-request: 1
     verified: true
     shodan-query: html:"Vagrantfile"
-  tags: config,exposure,vagrant,oss,files
+  tags: config,exposure,vagrant,oss
 
-http:
+requests:
   - method: GET
     path:
       - "{{BaseURL}}/Vagrantfile"

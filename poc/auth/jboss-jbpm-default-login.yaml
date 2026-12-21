@@ -12,10 +12,9 @@ info:
     cvss-score: 8.3
     cwe-id: CWE-522
   metadata:
-    max-request: 12
-    verified: true
+    verified: "true"
     shodan-query: html:"JBossWS"
-  tags: jboss,jbpm,default-login
+  tags: jboss,default-login,jboss
 
 http:
   - raw:
@@ -41,11 +40,13 @@ http:
         - user
         - shipper
         - admin
+        - admin
       pass:
         - manager
         - user
         - shipper
         - admin
+        - password
 
     stop-at-first-match: true
     cookie-reuse: true

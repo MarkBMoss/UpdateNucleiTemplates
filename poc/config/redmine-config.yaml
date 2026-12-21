@@ -1,23 +1,16 @@
 id: redmine-config
-
 info:
-  name: Redmine Configuration File - Detect
+  name: Redmine Configuration
   author: DhiyaneshDK
   severity: high
-  description: Redmine configuration file was detected.
   reference:
     - https://www.exploit-db.com/ghdb/5803
-  classification:
-    cvss-metrics: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-    cvss-score: 7.5
-    cwe-id: CWE-200
   metadata:
-    max-request: 3
     verified: true
-    google-query: intitle:"index of" configuration.yml
-  tags: exposure,redmine,devops,edb,files
+    google-dork: intitle:"index of" configuration.yml
+  tags: exposure,redmine,devops
 
-http:
+requests:
   - method: GET
     path:
       - "{{BaseURL}}/configuration.yml"
@@ -25,6 +18,7 @@ http:
       - "{{BaseURL}}/redmine/config/configuration.yml"
 
     stop-at-first-match: true
+
     matchers-condition: and
     matchers:
       - type: word
@@ -46,5 +40,3 @@ http:
       - type: status
         status:
           - 200
-
-# Enhanced by md on 2023/03/07

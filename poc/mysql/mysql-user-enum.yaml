@@ -12,12 +12,10 @@ info:
     verified: true
     max-request: 16
     shodan-query: "port:3306"
-  tags: js,mysql,network,enum
-
+  tags: brute,network,mysql
+  
 javascript:
-  - pre-condition: |
-      isPortOpen(Host,Port);
-    code: |
+  - code: |
       let m = require('nuclei/mysql');
       let c = m.MySQLClient();
       let response = c.ExecuteQuery(Host,Port,User,Pass,Query);
@@ -41,8 +39,8 @@ javascript:
         - admin
         - mysql
         - test
+        - 
     attack: clusterbomb
-
     stop-at-first-match: true
     matchers:
       - type: dsl
@@ -54,4 +52,3 @@ javascript:
         part: response
         json:
           - '.Rows[].user'
-# digest: 4b0a00483046022100d4e7677bf9c6094bc06b7145ad07b67859b34d03106faa76e99269a129b15290022100fb739127b1df6a6f9be1a6539253d83b72d9e15026335de6f77806ded8fcbaf7:922c64590222798bb761d5b6d8e72950

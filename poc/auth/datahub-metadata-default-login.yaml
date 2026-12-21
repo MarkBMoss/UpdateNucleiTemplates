@@ -12,7 +12,6 @@ info:
     cvss-score: 8.3
     cwe-id: CWE-522
   metadata:
-    max-request: 1
     verified: true
     shodan-query: http.title:"DataHub"
   tags: datahub,default-login
@@ -26,13 +25,17 @@ http:
 
         {"username":"{{username}}","password":"{{password}}"}
 
-    attack: pitchfork
+    attack: clusterbomb
     payloads:
       username:
         - datahub
+        - admin
+        - admin@{{Host}}
       password:
         - datahub
-
+        - password
+        - admin
+        
     matchers-condition: and
     matchers:
       - type: word

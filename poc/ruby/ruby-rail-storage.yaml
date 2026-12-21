@@ -5,12 +5,11 @@ info:
   author: DhiyaneshDK
   severity: low
   metadata:
-    max-request: 4
     verified: true
-    google-query: intitle:"index of" storage.yml
-  tags: exposure,ruby,devops,files
+    google-dork: intitle:"index of" storage.yml
+  tags: exposure,ruby,devops
 
-http:
+requests:
   - method: GET
     path:
       - "{{BaseURL}}/storage.yml"

@@ -5,12 +5,11 @@ info:
   author: DhiyaneshDk
   severity: info
   metadata:
-    max-request: 1
     verified: true
     shodan-query: ".styleci.yml"
-  tags: config,exposure,devops,files
+  tags: config,exposure,devops
 
-http:
+requests:
   - method: GET
     path:
       - "{{BaseURL}}/.styleci.yml"

@@ -13,11 +13,11 @@ info:
     cvss-score: 8.3
     cwe-id: CWE-522
   metadata:
-    max-request: 2
+    max-request: 10
     shodan-query:
       - http.title:"AEM Sign In"
       - http.component:"Adobe Experience Manager"
-  tags: default-login,misconfig,aem,adobe
+  tags: aem,default-login
 
 http:
   - method: GET
@@ -31,9 +31,25 @@ http:
     payloads:
       username:
         - admin
+        - test
+        - author
+        - grios
+        - anonymous
+        - replication-receiver
+        - jdoe@geometrixx.info
+        - aparker@geometrixx.info
+        - guest
       password:
         - admin
-
+        - test
+        - author
+        - password
+        - anonymous
+        - replication-receiver
+        - jdoe
+        - aparker
+        - guest
+        
     stop-at-first-match: true
     matchers-condition: and
     matchers:
@@ -50,5 +66,3 @@ http:
       - type: status
         status:
           - 200
-
-# Enhanced by md on 2023/01/06

@@ -4,6 +4,7 @@ info:
   name: Nacos - Detect
   author: Arm!tage
   severity: info
+  reference: https://medium.com/@mahitman1/how-i-found-a-goldmine-but-got-no-gold-e912a89fa522
   description: |
     Nacos was detected.
   classification:
@@ -14,7 +15,7 @@ info:
     max-request: 1
     verified: true
     shodan-query: title:"Nacos"
-  tags: tech,detect,nacos
+  tags: cloud,nacos
 
 http:
   - method: GET
