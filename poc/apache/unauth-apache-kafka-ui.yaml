@@ -12,14 +12,14 @@ info:
     max-request: 2
     verified: true
     shodan-query: http.title:"UI for Apache Kafka"
-  tags: apache,java
+  tags: misconfig,apache,kafka,unauth,exposure
 
 http:
   - method: GET
     path:
       - '{{BaseURL}}'
       - '{{BaseURL}}/ui/clusters/kafka-ui/brokers'
-      
+
     stop-at-first-match: true
     matchers-condition: and
     matchers:
@@ -27,7 +27,7 @@ http:
         part: body
         words:
           - '<title>UI for Apache Kafka</title>'
-          
+
       - type: status
         status:
           - 200

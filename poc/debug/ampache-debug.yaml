@@ -3,19 +3,19 @@ id: ampache-debug
 info:
   name: Ampache Debug Page
   author: ritikchaddha
-  severity: medium
+  severity: info
   metadata:
     max-request: 2
     verified: true
     shodan-query: http.title:"Ampache -- Debug Page"
-  tags: debug,php
+  tags: misconfig,ampache,debug
 
 http:
   - method: GET
     path:
       - '{{BaseURL}}'
       - '{{BaseURL}}/test.php?action=config'
-      
+
     stop-at-first-match: true
     host-redirects: true
     max-redirects: 2

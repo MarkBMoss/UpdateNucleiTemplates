@@ -7,14 +7,12 @@ info:
   description: noVNC login panel was detected.
   classification:
     cvss-metrics: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N
+    cvss-score: 0.0
     cwe-id: CWE-200
-    cpe: cpe:2.3:a:novnc:novnc:*:*:*:*:*:*:*:*
   metadata:
-    verified: true
     max-request: 2
+    verified: true
     shodan-query: http.title:"noVNC"
-    product: novnc
-    vendor: novnc
   tags: panel,novnc
 
 http:
@@ -26,9 +24,9 @@ http:
     host-redirects: true
     max-redirects: 2
     stop-at-first-match: true
-
     matchers-condition: and
     matchers:
+
       - type: word
         part: body
         words:
@@ -37,4 +35,5 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a00473045022100c12981cb347d59741b1dd45267cb497efe90022ce26a937ee6009ecc6adecdfc02202f717cd0cd4cedaf01a46852b3e8dd527adaa1a078d0f9632a03f9dc7abfe442:922c64590222798bb761d5b6d8e72950
+
+# Enhanced by md on 2022/12/01

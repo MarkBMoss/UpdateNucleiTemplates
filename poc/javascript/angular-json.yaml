@@ -10,7 +10,7 @@ info:
     shodan-query:
       - html:"angular.json"
       - html:"angular-cli.json"
-  tags: cloud,config
+  tags: exposure,angularjs,files
 
 http:
   - method: GET

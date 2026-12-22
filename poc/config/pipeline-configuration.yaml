@@ -4,7 +4,11 @@ info:
   name: Pipeline Configuration Exposure
   author: DhiyaneshDK
   severity: info
-  tags: config-files,config
+  metadata:
+    max-request: 1
+    verified: true
+    shodan-query: html:"pipeline.yaml"
+  tags: devops,exposure,cicd,files
 
 http:
   - method: GET
@@ -18,7 +22,6 @@ http:
           - 'system:'
           - 'project_name:'
         condition: and
-        case-insensitive: true
 
       - type: status
         status:

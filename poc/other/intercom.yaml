@@ -6,13 +6,15 @@ info:
   severity: info
   tags: intercom,tech
   reference: https://www.intercom.com
+  metadata:
+    max-request: 1
 
-requests:
+http:
   - method: GET
     path:
       - "{{BaseURL}}"
 
-    redirects: true
+    host-redirects: true
     max-redirects: 3
     matchers:
       - type: word

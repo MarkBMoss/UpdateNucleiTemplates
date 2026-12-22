@@ -3,7 +3,7 @@ id: jetbrains-webservers
 info:
   name: JetBrains WebServers File - Detect
   author: geeknik
-  severity: high
+  severity: info
   description: |
     JetBrains webservers file was detected. The file contains webserver credentials with encoded passwords.
   reference:
@@ -16,7 +16,7 @@ info:
     max-request: 3
     verified: true
     google-query: intitle:"index of" "WebServers.xml"
-  tags: config-files,config
+  tags: jetbrains,config,edb,files
 
 http:
   - method: GET

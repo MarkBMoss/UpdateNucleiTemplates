@@ -10,7 +10,7 @@ info:
     cvss-score: 5.8
     cwe-id: CWE-522
   metadata:
-    max-request: 3
+    max-request: 1
     verified: true
     shodan-query: basic realm="Kettle"
   tags: default-login,kettle
@@ -26,12 +26,8 @@ http:
     payloads:
       username:
         - cluster
-        - admin
-        - password
       password:
         - cluster
-        - admin
-        - password
 
     matchers-condition: and
     matchers:

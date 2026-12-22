@@ -5,10 +5,10 @@ info:
   author: DhiyaneshDK
   severity: info
   metadata:
-    verified: true
     max-request: 1
+    verified: true
     shodan-query: html:"Pipfile"
-  tags: dependency,config
+  tags: exposure,pip,devops,cicd,files
 
 http:
   - method: GET

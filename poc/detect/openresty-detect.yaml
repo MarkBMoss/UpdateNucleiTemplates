@@ -7,9 +7,10 @@ info:
   description: Some deployments of OpenResty spill their version numbers.
   tags: tech,openresty
   metadata:
+    max-request: 1
     shodan-query: product:"OpenResty"
 
-requests:
+http:
   - method: GET
     path:
       - "{{BaseURL}}"

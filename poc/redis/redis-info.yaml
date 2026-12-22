@@ -23,7 +23,7 @@ info:
     google-query:
       - intitle:"airflow - dags" || http.html:"apache airflow"
       - intitle:"sign in - airflow"
-  tags: js,redis,network,enum
+  tags: js,redis,network,enum,discovery
 
 javascript:
   - pre-condition: |
@@ -51,4 +51,4 @@ javascript:
           - connected_slaves:(\d+)
           - used_memory_human:(\d+\.\d+[KMGTPEZY]?)
           - role:(\w+)
-# digest: 490a0046304402203601980eeccf44ef6a2d2618c6198fa2efd4cbc504caf3b8c0fdf99840330b8802203d030a47d8bfc92668c8e33248cf136937451e613d7f5c1cb01381e35ef2221a:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022100de9335415bafc5694d748a7707733149ad5a1bb49722e504cac865909942ed0e022035541dbcf4f5de96abc9d53d4fd6875297da743dd8de5ecfb44c33da1fad1066:922c64590222798bb761d5b6d8e72950

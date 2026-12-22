@@ -13,7 +13,7 @@ info:
     max-request: 1
     verified: true
     shodan-query: http.title:"Welcome to the JBoss SOA Platform"
-  tags: java,jboss,panel
+  tags: panel,jboss,soa
 
 http:
   - method: GET

@@ -13,10 +13,10 @@ info:
     cvss-score: 8.3
     cwe-id: CWE-522
   metadata:
-    max-request: 16
-    verified: "true"
+    max-request: 5
+    verified: true
     shodan-query: http.title:adminer
-  tags: default-login,adminer,admin
+  tags: default-login,adminer
 
 http:
   - raw:
@@ -31,16 +31,12 @@ http:
     payloads:
       username:
         - root
-        - admin
       password:
         - root
         - toor
         - 123
-        - admin
-        - password
         - 123456
         - 123456789
-        - changeme
 
     host-redirects: true
     max-redirects: 1

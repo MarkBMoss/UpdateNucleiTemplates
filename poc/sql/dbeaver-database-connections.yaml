@@ -12,15 +12,14 @@ info:
     cvss-score: 0.0
     cwe-id: CWE-200
   metadata:
-    max-request: 2
+    max-request: 1
     verified: true
-  tags: generic,config
+  tags: dbeaver,files,exposure
 
 http:
   - method: GET
     path:
       - "{{BaseURL}}/.dbeaver/data-sources.json"
-      - "{{BaseURL}}/.dbeaver/data-sources.js"
 
     matchers-condition: and
     matchers:

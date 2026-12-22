@@ -6,8 +6,10 @@ info:
   severity: info
   description: Detects HashiCorp Boundary
   tags: tech,hashicorp
+  metadata:
+    max-request: 1
 
-requests:
+http:
   - method: GET
     path:
       - "{{BaseURL}}"

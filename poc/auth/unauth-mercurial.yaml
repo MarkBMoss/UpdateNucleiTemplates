@@ -8,7 +8,7 @@ info:
     max-request: 1
     verified: true
     shodan-query: html:"Mercurial repositories index"
-  tags: cloud,generic
+  tags: misconfig,unauth,mercurial
 
 http:
   - method: GET

@@ -3,12 +3,12 @@ id: github-debug
 info:
   name: GitHub Debug Page
   author: ritikchaddha
-  severity: medium
+  severity: info
   metadata:
     max-request: 1
     verified: true
     shodan-query: http.title:"GitHub Debug"
-  tags: github,debug,cloud
+  tags: misconfig,github,debug
 
 http:
   - method: GET

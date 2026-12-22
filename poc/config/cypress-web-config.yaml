@@ -13,7 +13,7 @@ info:
     max-request: 1
     verified: true
     shodan-query: http.title:"PendingInstallVZW - Web Page Configuration"
-  tags: config-files
+  tags: exposure,cypress,pendinginstallvzw,config
 
 http:
   - method: GET

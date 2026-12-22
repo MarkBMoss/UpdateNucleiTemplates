@@ -1,28 +1,22 @@
 id: aem-cms
 
 info:
-  name: AEM CMS Finder
-  author: reewardius
-  reference: https://realm3ter.medium.com/aem-bug-in-adobe-416763d3ad04
+  name: AEM Finder
+  author: Swissky
   severity: info
-  tags: aem
+  tags: aem,tech
+  metadata:
+    max-request: 1
 
 http:
   - method: GET
     path:
-      - "{{BaseURL}}/libs/granite/core/content/login.html"
-      - "{{BaseURL}}/..;/libs/granite/core/content/login.html"
-      - "{{BaseURL}}/%2e/libs/granite/core/content/login.html"
-      - "{{BaseURL}}/"
-      
-    stop-at-first-match: true
+      - "{{BaseURL}}"
+
     redirects: true
-    max-redirects: 4
+    max-redirects: 2
     matchers:
       - type: word
         part: body
         words:
           - "Welcome to Adobe Experience Manager"
-          - "/content/dam/"
-          - "/etc/clientlibs/"
-        condition: or

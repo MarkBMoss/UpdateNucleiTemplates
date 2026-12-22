@@ -6,27 +6,18 @@ info:
   severity: low
   reference:
     - https://raw.githubusercontent.com/maurosoria/dirsearch/master/db/dicc.txt
-    - https://thinkloveshare.com/hacking/1001_ways_to_pwn_prod/
-    - https://github.com/mpgn/Spring-Boot-Actuator-Exploit
-    - https://github.com/laluka/jolokia-exploitation-toolkit
   metadata:
+    max-request: 2
     verified: true
     shodan-query: title:"Eureka"
-  tags: java,generic,jolokia
+  tags: misconfig,springboot,exposure
 
 http:
   - method: GET
     path:
       - "{{BaseURL}}/jolokia"
-      - "{{BaseURL}}/..;/jolokia"
-      - "{{BaseURL}}/;/jolokia"
-      - "{{BaseURL}}/%2e/jolokia"
-      - "{{BaseURL}}////jolokia"
-      - "{{BaseURL}}/../jolokia"
-      - "{{BaseURL}}/..%09/jolokia"
-      - "{{BaseURL}}/..;\\jolokia"
       - "{{BaseURL}}/actuator/jolokia"
-      
+
     stop-at-first-match: true
     matchers-condition: and
     matchers:
@@ -36,16 +27,18 @@ http:
           - '"config":{'
           - '"agentId":"'
         condition: and
-        
+
       - type: word
         part: header
         words:
           - "application/json"
           - "application/vnd.spring-boot.actuator"
           - "application/vnd.spring-boot.actuator.v1+json"
+          - "application/vnd.spring-boot.actuator.v2+json"
+          - "application/vnd.spring-boot.actuator.v3+json"
           - "text/plain"
         condition: or
-        
+
       - type: status
         status:
           - 200

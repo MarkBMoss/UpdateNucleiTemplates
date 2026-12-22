@@ -6,7 +6,7 @@ info:
   severity: high
   description: Apache Dubbo Unauthenticated Access.
   reference:
-  tags: apache,java,network
+  tags: network,dubbo,apache,unauth
 
 network:
   - inputs:

@@ -8,7 +8,7 @@ info:
     max-request: 1
     verified: true
     shodan-query: http.title:"TYPO3 Exception"
-  tags: debug,php
+  tags: typo3,debug,misconfig
 
 http:
   - method: GET
@@ -23,7 +23,7 @@ http:
           - "TYPO3 Exception"
           - "Uncaught TYPO3 Exception"
         condition: or
-        
+
       - type: status
         status:
           - 500

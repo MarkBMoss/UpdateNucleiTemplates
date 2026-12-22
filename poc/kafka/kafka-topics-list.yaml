@@ -10,7 +10,7 @@ info:
     max-request: 1
     verified: true
     shodan-query: product:"Kafka"
-  tags: network,kafka
+  tags: network,detect,enum,kafka,apache
 
 tcp:
   - inputs:

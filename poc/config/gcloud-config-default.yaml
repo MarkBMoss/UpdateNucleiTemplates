@@ -14,7 +14,7 @@ info:
     max-request: 2
     verified: true
     shodan-query: html:"access_tokens.db"
-  tags: generic,config
+  tags: google,cloud,devops,exposure
 
 http:
   - method: GET
@@ -30,7 +30,6 @@ http:
           - '[core]'
           - 'account'
         condition: and
-        case-insensitive: true
 
       - type: status
         status:
