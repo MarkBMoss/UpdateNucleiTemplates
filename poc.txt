@@ -3583,6 +3583,7 @@
 ./poc/auth/casdoor-users-password_1.yaml
 ./poc/auth/casdoor-users-password_2.yaml
 ./poc/auth/casdoor-users-password_3.yaml
+./poc/auth/cassandra-unauthenticated-access.yaml
 ./poc/auth/casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang-0726a99adb09c186380cdec5e29ed862.yaml
 ./poc/auth/casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang-d41d8cd98f00b204e9800998ecf8427e.yaml
 ./poc/auth/casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang-e18c0f8b657dec677e73c764cc9f1afe.yaml
@@ -5066,6 +5067,7 @@
 ./poc/auth/exposed-authentication_asmx.yaml
 ./poc/auth/exposed-gitcredentials.yaml
 ./poc/auth/exposed-keycloak-config_2.yaml
+./poc/auth/exposed-keystore-database.yaml
 ./poc/auth/exposed-vnc-no-auth.yaml
 ./poc/auth/external_login-488f1a2f-01c8-40cf-b52f-d707271105f5.yaml
 ./poc/auth/external_login-bdb40f51-dac2-40e7-beb1-154d982f7af3.yaml
@@ -16765,6 +16767,7 @@
 ./poc/config/expect-ct-misconfigured.yaml
 ./poc/config/exposed-config-ini.yaml
 ./poc/config/exposed-config-ini_1.yaml
+./poc/config/exposed-cursor-config.yaml
 ./poc/config/exposed-git-config.yaml
 ./poc/config/exposed-gitlab-ci-config.yaml
 ./poc/config/extreme-netconfig-ui-7371.yaml
@@ -32574,6 +32577,7 @@
 ./poc/cve/CVE-2014-1750.yaml
 ./poc/cve/CVE-2014-1750_2.yaml
 ./poc/cve/CVE-2014-1750_3.yaml
+./poc/cve/CVE-2014-1841.yaml
 ./poc/cve/CVE-2014-1841_1.yaml
 ./poc/cve/CVE-2014-1841_10.yaml
 ./poc/cve/CVE-2014-1841_11.yaml
@@ -115158,6 +115162,7 @@
 ./poc/cve/CVE-2024-3309-f037a57aa9340bf32069b2b7936631d4.yaml
 ./poc/cve/CVE-2024-3309-qi_addons_for_elementor-e154a12d-8ade-456e-ad64-e1cd419e2b2c.yaml
 ./poc/cve/CVE-2024-3309.yaml
+./poc/cve/CVE-2024-33113.yaml
 ./poc/cve/CVE-2024-33113_1.yaml
 ./poc/cve/CVE-2024-33113_2.yaml
 ./poc/cve/CVE-2024-3312-8387de4f5abadf77e20cca8faeb5f98a.yaml
@@ -116543,6 +116548,7 @@
 ./poc/cve/CVE-2024-3495_1.yaml
 ./poc/cve/CVE-2024-3495_2.yaml
 ./poc/cve/CVE-2024-34982.yaml
+./poc/cve/CVE-2024-34982_1.yaml
 ./poc/cve/CVE-2024-3499-7053d09b698b523748d97b5922836456.yaml
 ./poc/cve/CVE-2024-3499-elementskit_lite-6158ec37-a6fb-42f9-bab6-bf547ea28ea0.yaml
 ./poc/cve/CVE-2024-3499.yaml
@@ -127590,6 +127596,7 @@
 ./poc/cve/CVE-2024-6911.yaml
 ./poc/cve/CVE-2024-6911_1.yaml
 ./poc/cve/CVE-2024-6922.yaml
+./poc/cve/CVE-2024-6922_1.yaml
 ./poc/cve/CVE-2024-6924-891d9031ce68d673cb979a413864b2b9_1.yaml
 ./poc/cve/CVE-2024-6924-truebooker_appointment_booking-971d40d2-428f-49d9-8918-89843980f177.yaml
 ./poc/cve/CVE-2024-6924.yaml
@@ -143222,7 +143229,6 @@
 ./poc/cve/CVE-2025-5804-case_theme_user-abdd0f26-906f-43ac-9524-d072bb7bbf48.yaml
 ./poc/cve/CVE-2025-5804.yaml
 ./poc/cve/CVE-2025-58044.yaml
-./poc/cve/CVE-2025-58045.yaml
 ./poc/cve/CVE-2025-5805-electron-7192ec68-1903-498b-a142-b3be4c9544b1.yaml
 ./poc/cve/CVE-2025-5807-gwolle_gb-956f86c5-05af-41c3-a779-5b25f62122dd.yaml
 ./poc/cve/CVE-2025-5807.yaml
@@ -147420,6 +147426,7 @@
 ./poc/cve/CVE-2026-10749-post_duplicator-6afd5a43-a835-4251-b7b2-a787582c9e71.yaml
 ./poc/cve/CVE-2026-1075-zt_captcha-9f9d6da5-1598-4df4-8efc-306370446443.yaml
 ./poc/cve/CVE-2026-10750-royal_mcp-eb8af5d6-8b98-4a87-a588-0af74af2cd50.yaml
+./poc/cve/CVE-2026-10750.yaml
 ./poc/cve/CVE-2026-107506-simple_banner-4e47238a-8386-4a41-a1b5-786c125046a8.yaml
 ./poc/cve/CVE-2026-107507-squadeno_club_sports_manager-459a5f66-b64d-48cf-87c1-f069f9f7f205.yaml
 ./poc/cve/CVE-2026-107508-ultimate_multisite-2f6f2f22-dfb6-4ebb-952c-d72d3ea4232e.yaml
@@ -148691,6 +148698,7 @@
 ./poc/cve/CVE-2026-119152-latepoint-61d820ce-73e5-4db0-b3dd-b327edb0a5ad.yaml
 ./poc/cve/CVE-2026-119153-swift_performance_lite-06312a69-3781-4844-bfc1-4ed9f7c5ed87.yaml
 ./poc/cve/CVE-2026-119155-wpforo-3d6cc723-5c58-4c36-af29-da101174293c.yaml
+./poc/cve/CVE-2026-119155.yaml
 ./poc/cve/CVE-2026-119156-download_manager-1cfe8902-9ddf-4dac-80ca-17589b737cd5.yaml
 ./poc/cve/CVE-2026-119157-capability_manager_enhanced-68c1e42d-4b6d-481d-8b93-bbc07f3b8fa6.yaml
 ./poc/cve/CVE-2026-119158-pie_register-dd9a4fa5-17b0-41dc-94f9-b07ada23a6e1.yaml
@@ -157256,6 +157264,7 @@
 ./poc/cve/CVE-2026-64638-wordpress-278da117-fe04-45d6-86d4-e71fe6536032.yaml
 ./poc/cve/CVE-2026-64638.yaml
 ./poc/cve/CVE-2026-64849.yaml
+./poc/cve/CVE-2026-64854.yaml
 ./poc/cve/CVE-2026-64858.yaml
 ./poc/cve/CVE-2026-6495-ajax_load_more-1baa699e-b071-490c-b932-2dea603165e1.yaml
 ./poc/cve/CVE-2026-6495.yaml
@@ -159677,6 +159686,7 @@
 ./poc/cve/CVE-2026-94573-repeater_for_elementor-ea28fc6c-50d6-406b-9205-3f1bec577644.yaml
 ./poc/cve/CVE-2026-94589-extensions_for_cf7-fa3193c4-dd3e-4d9e-be42-769c7358beae.yaml
 ./poc/cve/CVE-2026-94590-sell_downloads-8fdb3f8e-083a-4271-b490-465ded618bb5.yaml
+./poc/cve/CVE-2026-94599.yaml
 ./poc/cve/CVE-2026-94632-blockstrap_page_builder_blocks-44995410-b015-4732-a046-034c3dbdd221.yaml
 ./poc/cve/CVE-2026-94641-userswp-8044951e-be32-4cc8-ac3f-dde21ea932af.yaml
 ./poc/cve/CVE-2026-94661-jet_blog-1637e069-ab26-4d25-88b6-e8e66560fd49.yaml
@@ -159750,6 +159760,7 @@
 ./poc/cve/CVE-2026-95809-opti_behavior-6c631593-4857-46c8-80b3-d028524cb86c.yaml
 ./poc/cve/CVE-2026-95810-easy_form_builder-aaeef32a-0bef-4d25-84a2-b4f460096774.yaml
 ./poc/cve/CVE-2026-95817-dofollow_case_by_case-2e426151-a8cb-48b9-9fa4-170fc3371629.yaml
+./poc/cve/CVE-2026-95858.yaml
 ./poc/cve/CVE-2026-9586.yaml
 ./poc/cve/CVE-2026-95864-themify_builder-fc021ee6-694a-426b-b399-8dd015fd99d2.yaml
 ./poc/cve/CVE-2026-95865-beaver_builder_lite_version-1dfb9957-1326-474d-94bc-3472901c112b.yaml
@@ -172427,6 +172438,7 @@
 ./poc/exposed/cadvisor-exposure_3.yaml
 ./poc/exposed/cadvisor-exposure_4.yaml
 ./poc/exposed/cakefile-exposure.yaml
+./poc/exposed/catdv-server-info-api-exposed.yaml
 ./poc/exposed/caucho-resin-info-disclosure-1.yaml
 ./poc/exposed/caucho-resin-info-disclosure-2.yaml
 ./poc/exposed/caucho-resin-info-disclosure-871.yaml
@@ -172655,6 +172667,7 @@
 ./poc/exposed/exposed-glances-api_4.yaml
 ./poc/exposed/exposed-grafana.yaml
 ./poc/exposed/exposed-graphql.yaml
+./poc/exposed/exposed-har-file.yaml
 ./poc/exposed/exposed-hg-7311.yaml
 ./poc/exposed/exposed-hg.yaml
 ./poc/exposed/exposed-hg_1.yaml
@@ -172689,6 +172702,7 @@
 ./poc/exposed/exposed-mcp-sse-server_3.yaml
 ./poc/exposed/exposed-merge-metadata-servlet.yaml
 ./poc/exposed/exposed-metrics.yaml
+./poc/exposed/exposed-nohup-log.yaml
 ./poc/exposed/exposed-nomad-7325.yaml
 ./poc/exposed/exposed-nomad-7326.yaml
 ./poc/exposed/exposed-nomad-7327.yaml
@@ -172739,6 +172753,7 @@
 ./poc/exposed/exposed-swagger-ui.yaml
 ./poc/exposed/exposed-swagger-ui_1.yaml
 ./poc/exposed/exposed-symfony-profiler.yaml
+./poc/exposed/exposed-tfplan-file.yaml
 ./poc/exposed/exposed-user-info-error-messages (2).yaml
 ./poc/exposed/exposed-user-info-error-messages.yaml
 ./poc/exposed/exposed-vscode-7356.yaml
@@ -172778,6 +172793,7 @@
 ./poc/exposed/filezilla-exposed_2.yaml
 ./poc/exposed/filezilla-exposed_3.yaml
 ./poc/exposed/firebase-messaging-sw-js-exposure.yaml
+./poc/exposed/firecrawl-api-exposed.yaml
 ./poc/exposed/flink-exposure-7509.yaml
 ./poc/exposed/flink-exposure-7510.yaml
 ./poc/exposed/flink-exposure.yaml
@@ -173010,6 +173026,7 @@
 ./poc/exposed/linktap-gateway-exposure_2.yaml
 ./poc/exposed/linktap-gateway-exposure_3.yaml
 ./poc/exposed/linux-bashrc-disclosure.yaml
+./poc/exposed/llama-swap-ui-exposed.yaml
 ./poc/exposed/locust-exposure.yaml
 ./poc/exposed/locust-exposure_1.yaml
 ./poc/exposed/locust-exposure_2.yaml
@@ -173046,6 +173063,7 @@
 ./poc/exposed/makefile-exposure.yaml
 ./poc/exposed/maven-repo-exposure.yaml
 ./poc/exposed/maven-settings-xml-exposure.yaml
+./poc/exposed/mcpjungle-dashboard-exposed.yaml
 ./poc/exposed/memtracker-exposure.yaml
 ./poc/exposed/metabase-installer-exposure.yaml
 ./poc/exposed/mobsf-framework-exposure.yaml
@@ -247199,10 +247217,12 @@
 ./poc/other/missing-hsts_1.yaml
 ./poc/other/missing-hsts_2.yaml
 ./poc/other/missing-mfa.yaml
+./poc/other/missing-mta-sts-record.yaml
 ./poc/other/missing-or-weak-code-obfuscation.yaml
 ./poc/other/missing-sri.yaml
 ./poc/other/missing-sri_1.yaml
 ./poc/other/missing-sri_2.yaml
+./poc/other/missing-tls-rpt-record.yaml
 ./poc/other/missing-x-content-type-options.yaml
 ./poc/other/missing-x-frame-options.yaml
 ./poc/other/missing-x-frame-options_1.yaml
@@ -250800,6 +250820,7 @@
 ./poc/other/nugget-by-ingot.yaml
 ./poc/other/nugget-by-ingot_1.yaml
 ./poc/other/nugget_by_ingot-3fda31fa-efc9-44b9-99ba-9e3e23aa2ee0.yaml
+./poc/other/nukeviet.yaml
 ./poc/other/number-chat-ff9293ba28748efa2ab9a2fe77385468.yaml
 ./poc/other/number-chat.yaml
 ./poc/other/number-chat_1.yaml
@@ -262478,6 +262499,7 @@
 ./poc/other/scp-admin-disabled.yaml
 ./poc/other/scp-admin.yaml
 ./poc/other/scratch.yaml
+./poc/other/screenconnect-server-outdated.yaml
 ./poc/other/screenconnect.yaml
 ./poc/other/screenshot-machine-shortcode.yaml
 ./poc/other/screenshot-machine-shortcode_1.yaml
@@ -308033,6 +308055,7 @@
 ./poc/web/webwinkelkeur-d41d8cd98f00b204e9800998ecf8427e.yaml
 ./poc/web/webwinkelkeur.yaml
 ./poc/web/webwinkelkeur_1.yaml
+./poc/web/wetty-web-terminal-exposed.yaml
 ./poc/web/whatweb.yaml
 ./poc/web/windows-server-remote-web-access-panel.yaml
 ./poc/web/winwebmail.yaml
