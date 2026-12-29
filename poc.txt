@@ -32577,7 +32577,6 @@
 ./poc/cve/CVE-2014-1750.yaml
 ./poc/cve/CVE-2014-1750_2.yaml
 ./poc/cve/CVE-2014-1750_3.yaml
-./poc/cve/CVE-2014-1841.yaml
 ./poc/cve/CVE-2014-1841_1.yaml
 ./poc/cve/CVE-2014-1841_10.yaml
 ./poc/cve/CVE-2014-1841_11.yaml
@@ -51642,6 +51641,7 @@
 ./poc/cve/CVE-2019-19781_8.yaml
 ./poc/cve/CVE-2019-19822.yaml
 ./poc/cve/CVE-2019-19822_7.yaml
+./poc/cve/CVE-2019-19823.yaml
 ./poc/cve/CVE-2019-19823_8.yaml
 ./poc/cve/CVE-2019-19824-4052.yaml
 ./poc/cve/CVE-2019-19824.yaml
@@ -63956,6 +63956,7 @@
 ./poc/cve/CVE-2021-32305_3.yaml
 ./poc/cve/CVE-2021-32305_4.yaml
 ./poc/cve/CVE-2021-3239.yaml
+./poc/cve/CVE-2021-32478.yaml
 ./poc/cve/CVE-2021-32605.yaml
 ./poc/cve/CVE-2021-32615.yaml
 ./poc/cve/CVE-2021-32618-6140.yaml
@@ -72662,6 +72663,7 @@
 ./poc/cve/CVE-2022-29303_2.yaml
 ./poc/cve/CVE-2022-29303_3.yaml
 ./poc/cve/CVE-2022-29303_4.yaml
+./poc/cve/CVE-2022-29316.yaml
 ./poc/cve/CVE-2022-2933-0mk_shortener-3b798c64-3434-427d-b578-5abbdac8cd0e.yaml
 ./poc/cve/CVE-2022-2933-f5e6a7a570f5c7f71a3880029fa4ebf1.yaml
 ./poc/cve/CVE-2022-2933.yaml
@@ -93194,7 +93196,6 @@
 ./poc/cve/CVE-2023-40749_1.yaml
 ./poc/cve/CVE-2023-40750.yaml
 ./poc/cve/CVE-2023-40750_1.yaml
-./poc/cve/CVE-2023-40751.yaml
 ./poc/cve/CVE-2023-40751_1.yaml
 ./poc/cve/CVE-2023-40752.yaml
 ./poc/cve/CVE-2023-40752_1.yaml
@@ -167309,7 +167310,7 @@
 ./poc/debug/laravel-debug-error-post.yaml
 ./poc/debug/laravel-debug-error.yaml
 ./poc/debug/laravel-debug-error_1.yaml
-./poc/debug/laravel-debug-info-leak.yml
+./poc/debug/laravel-debug-info-leak.yaml
 ./poc/debug/laravel-debug-infoleak.yaml
 ./poc/debug/laravel-debug-infoleak_1.yaml
 ./poc/debug/laravel-debug-mode-405.yaml
@@ -167318,7 +167319,7 @@
 ./poc/debug/laravel-debug.yaml
 ./poc/debug/larvel-debug-error.yaml
 ./poc/debug/larvel-debug.yaml
-./poc/debug/larvel-debugbar-enabled_1.yaml
+./poc/debug/larvel-debugbar-enabled.yaml
 ./poc/debug/mail_debug_for_woocommerce-04419d7c-e74e-4c64-a04e-58fcf9f6059d.yaml
 ./poc/debug/milvus-expr-debug-by-dev-rce.yaml
 ./poc/debug/npm-debug-log.yaml
