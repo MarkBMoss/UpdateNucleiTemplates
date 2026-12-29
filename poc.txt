@@ -8717,6 +8717,7 @@
 ./poc/auth/openclaw-sessions-exposed.yaml
 ./poc/auth/openclaw-weak-tokens.yaml
 ./poc/auth/openclaw-ws-no-auth.yaml
+./poc/auth/opencloud-caldav-auth-bypass.yaml
 ./poc/auth/openemr-default-login-9269.yaml
 ./poc/auth/openemr-default-login-9269_2.yaml
 ./poc/auth/openemr-default-login-9270_1.yaml
@@ -32577,6 +32578,7 @@
 ./poc/cve/CVE-2014-1750.yaml
 ./poc/cve/CVE-2014-1750_2.yaml
 ./poc/cve/CVE-2014-1750_3.yaml
+./poc/cve/CVE-2014-1841.yaml
 ./poc/cve/CVE-2014-1841_1.yaml
 ./poc/cve/CVE-2014-1841_10.yaml
 ./poc/cve/CVE-2014-1841_11.yaml
@@ -54743,6 +54745,7 @@
 ./poc/cve/CVE-2020-24877.yaml
 ./poc/cve/CVE-2020-24881.yaml
 ./poc/cve/CVE-2020-24900.yaml
+./poc/cve/CVE-2020-24901.yaml
 ./poc/cve/CVE-2020-24902.yaml
 ./poc/cve/CVE-2020-24902_1.yaml
 ./poc/cve/CVE-2020-24902_3.yaml
@@ -121266,6 +121269,7 @@
 ./poc/cve/CVE-2024-4535_1.yaml
 ./poc/cve/CVE-2024-45388.yaml
 ./poc/cve/CVE-2024-45388_1.yaml
+./poc/cve/CVE-2024-45409.yaml
 ./poc/cve/CVE-2024-4541-a13821acc4717443a1924b4c9fcddcab.yaml
 ./poc/cve/CVE-2024-4541-custom_product_list_table-4c046e0c-32d2-47d1-9890-d05d69217161.yaml
 ./poc/cve/CVE-2024-4541.yaml
@@ -143229,7 +143233,6 @@
 ./poc/cve/CVE-2025-5804-case_theme_user-abdd0f26-906f-43ac-9524-d072bb7bbf48.yaml
 ./poc/cve/CVE-2025-5804.yaml
 ./poc/cve/CVE-2025-58044.yaml
-./poc/cve/CVE-2025-58045.yaml
 ./poc/cve/CVE-2025-5805-electron-7192ec68-1903-498b-a142-b3be4c9544b1.yaml
 ./poc/cve/CVE-2025-5807-gwolle_gb-956f86c5-05af-41c3-a779-5b25f62122dd.yaml
 ./poc/cve/CVE-2025-5807.yaml
@@ -156867,7 +156870,6 @@
 ./poc/cve/CVE-2026-5920-bold_page_builder-629fee36-1fea-4a4d-acc2-9ba18d0b6487.yaml
 ./poc/cve/CVE-2026-5924-getwid-a0db9693-df56-44d3-9167-c21e868c3f88.yaml
 ./poc/cve/CVE-2026-59309.yaml
-./poc/cve/CVE-2026-59310.yaml
 ./poc/cve/CVE-2026-5934-wp_rocket-3560bf50-2190-4469-9d92-b6b59f118324.yaml
 ./poc/cve/CVE-2026-59509.yaml
 ./poc/cve/CVE-2026-59511-exclusive_addons_for_elementor-e0204832-4d1e-42af-8a1f-7610bed98111.yaml
@@ -168001,8 +168003,8 @@
 ./poc/detect/acontent-detect.yaml
 ./poc/detect/activecollab-detect.yaml
 ./poc/detect/activecollab-detect_1.yaml
+./poc/detect/activemq-openwire-transport-detect.yaml
 ./poc/detect/activemq-openwire-transport-detect_1.yaml
-./poc/detect/activemq-openwire-transport-detect_2.yaml
 ./poc/detect/acunetix-panel-detect.yaml
 ./poc/detect/ad-blocking-detector-29a2fe62a95c9b7d06f91cd4f479a678.yaml
 ./poc/detect/ad-blocking-detector.yaml
