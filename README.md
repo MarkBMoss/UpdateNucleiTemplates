@@ -4,12 +4,12 @@ UpdateNucleiTemplates，每日更新
 这个项目是一个 Python 脚本，用于批量克隆 GitHub 项目，获取 Nuclei Templates，并将 POC 按类别分类存放到文件夹中。同时，使用 GitHub Action 每日自动运行脚本。
 # POC 详情统计
 
-> **当前项目 POC 更新时间：**`2026-12-31 00:26`
+> **当前项目 POC 更新时间：**`2026-12-31 21:24`
 
 | ID | 标签      | 数量 | 目录       | 数量 | 严重性   | 数量 |
 |:---| :-------- | :--- | :--------- | :--- | :------- | :--- |
 | 1 | cve | 85641 | other | 57032 | medium | 33972 |
-| 2 | wordpress | 79281 | cve | 38232 | low | 31049 |
+| 2 | wordpress | 79280 | cve | 38232 | low | 31049 |
 | 3 | wp-plugin | 73545 | wordpress | 7811 | info | 26233 |
 | 4 | candidate | 37796 | sql | 4218 | high | 25391 |
 | 5 | low | 28871 | remote_code_execution | 3819 | critical | 13468 |

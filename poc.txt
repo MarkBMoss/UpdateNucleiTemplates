@@ -2307,12 +2307,12 @@
 ./poc/api/tumblr-api-csp-bypass.yaml
 ./poc/api/tumblr-api-csp-bypass_2.yaml
 ./poc/api/twilio-api-10860.yaml
+./poc/api/twilio-api-10861.yaml
 ./poc/api/twilio-api-key.yaml
 ./poc/api/twilio-api-key_1.yaml
 ./poc/api/twilio-api-key_2.yaml
 ./poc/api/twilio-api-key_3.yaml
 ./poc/api/twilio-api-key_4.yaml
-./poc/api/twilio-api.yaml
 ./poc/api/twitch-api-token.yaml
 ./poc/api/twitter-api-csp-bypass_1.yaml
 ./poc/api/twitter-api-key.yaml
@@ -4912,7 +4912,6 @@
 ./poc/auth/creatio-login-panel_5.yaml
 ./poc/auth/creatio-login-panel_7.yaml
 ./poc/auth/cred_frontend_editor-575edf4e-235d-4ad7-a6dd-3ffdbf4c71b5.yaml
-./poc/auth/credential-exposure-file.yaml
 ./poc/auth/credential-guard-disabled.yaml
 ./poc/auth/credential-guard-disabled_1.yaml
 ./poc/auth/credential-guard-disabled_2.yaml
@@ -5022,7 +5021,7 @@
 ./poc/auth/dahua_icc_login_unauthorized.yaml
 ./poc/auth/dahua_icc_login_unauthorized_1.yaml
 ./poc/auth/dameng-weak-login.yaml
-./poc/auth/database-credentials_1.yaml
+./poc/auth/database-credentials.yaml
 ./poc/auth/database-credentials_2.yaml
 ./poc/auth/database-username-and-password .yaml
 ./poc/auth/database-username-and-password.yaml
@@ -7185,9 +7184,9 @@
 ./poc/auth/mapbox-token.yaml
 ./poc/auth/marimo-unauth.yaml
 ./poc/auth/mass_users_password_reset-2a1dab96-080e-4cbf-baee-60050d949dc5.yaml
+./poc/auth/matomo-login-portal.yaml
 ./poc/auth/matomo-login-portal_1.yaml
 ./poc/auth/matomo-login-portal_2.yaml
-./poc/auth/matomo-login-portal_3.yaml
 ./poc/auth/matomo-login-portal_5.yaml
 ./poc/auth/matomo-login-portal_6.yaml
 ./poc/auth/max-password-age-too-high_1.yaml
@@ -9714,9 +9713,9 @@
 ./poc/auth/threatq-login_4.yaml
 ./poc/auth/threatq-login_5.yaml
 ./poc/auth/threatq-login_6.yaml
+./poc/auth/thruk-login.yaml
 ./poc/auth/thruk-login_1.yaml
 ./poc/auth/thruk-login_2.yaml
-./poc/auth/thruk-login_3.yaml
 ./poc/auth/thruk-login_5.yaml
 ./poc/auth/thruk-login_6.yaml
 ./poc/auth/thruk-login_7.yaml
@@ -14122,7 +14121,7 @@
 ./poc/cnvd/discuz-ml3x-cnvd-2019-22239.yml
 ./poc/cnvd/e-zkeco-cnvd-2020-57264-read-file.yaml
 ./poc/cnvd/ecology-loginSSO-sql-CNVD-2021-33202_1.yaml
-./poc/cnvd/ecshop-cnvd-2020-58823-sqli.yml
+./poc/cnvd/ecshop-cnvd-2020-58823-sqli.yaml
 ./poc/cnvd/eea-info-leak-cnvd-2021-10543.yaml
 ./poc/cnvd/fanwei-Ecology-browser-sqli-CNVD-2023-12632.yaml
 ./poc/cnvd/h5s-video-platform-cnvd-2020-67113-unauth.yaml
@@ -14957,7 +14956,7 @@
 ./poc/config/misconfig-workflow.yaml
 ./poc/config/misconfig.yaml
 ./poc/config/misconfigurations_2.yml
-./poc/config/misconfigured-concrete5_1.yaml
+./poc/config/misconfigured-concrete5.yaml
 ./poc/config/misconfigured-concrete5_2.yaml
 ./poc/config/misconfigured-concrete5_3.yaml
 ./poc/config/misconfigured-concrete5_4.yaml
@@ -18327,6 +18326,7 @@
 ./poc/cve/CVE-2009-0545-1402_1.yaml
 ./poc/cve/CVE-2009-0545-1403.yaml
 ./poc/cve/CVE-2009-0545-1403_1.yaml
+./poc/cve/CVE-2009-0545-1404.yaml
 ./poc/cve/CVE-2009-0545-1406.yaml
 ./poc/cve/CVE-2009-0545-1407.yaml
 ./poc/cve/CVE-2009-0545.yaml
@@ -32812,6 +32812,7 @@
 ./poc/cve/CVE-2014-8676_7_1.yaml
 ./poc/cve/CVE-2014-8676_8.yaml
 ./poc/cve/CVE-2014-8676_9.yaml
+./poc/cve/CVE-2014-8682-2409.yaml
 ./poc/cve/CVE-2014-8682-2409_1.yaml
 ./poc/cve/CVE-2014-8682-2410.yaml
 ./poc/cve/CVE-2014-8682.yaml
@@ -42256,6 +42257,7 @@
 ./poc/cve/CVE-2017-12131-easy_testimonials-d3a5d7c3-b9dd-46e8-92e2-455ef1394b50.yaml
 ./poc/cve/CVE-2017-12131.yaml
 ./poc/cve/CVE-2017-12131_2.yaml
+./poc/cve/CVE-2017-12138-2876.yaml
 ./poc/cve/CVE-2017-12138-2877.yaml
 ./poc/cve/CVE-2017-12138-2878.yaml
 ./poc/cve/CVE-2017-12138.yaml
@@ -44100,6 +44102,7 @@
 ./poc/cve/CVE-2017-7504.yaml
 ./poc/cve/CVE-2017-7504_2.yaml
 ./poc/cve/CVE-2017-7525_1.yaml
+./poc/cve/CVE-2017-7529-3063.yaml
 ./poc/cve/CVE-2017-7529-3066.yaml
 ./poc/cve/CVE-2017-7529.yaml
 ./poc/cve/CVE-2017-7529_1.yaml
@@ -45314,6 +45317,7 @@
 ./poc/cve/CVE-2018-15571.yaml
 ./poc/cve/CVE-2018-15571_2.yaml
 ./poc/cve/CVE-2018-15571_3.yaml
+./poc/cve/CVE-2018-15640-3340.yaml
 ./poc/cve/CVE-2018-15640.yaml
 ./poc/cve/CVE-2018-15657.yaml
 ./poc/cve/CVE-2018-15740.yaml
@@ -45324,7 +45328,6 @@
 ./poc/cve/CVE-2018-15745_2.yaml
 ./poc/cve/CVE-2018-15745_3.yaml
 ./poc/cve/CVE-2018-15756.yaml
-./poc/cve/CVE-2018-15811.yaml
 ./poc/cve/CVE-2018-15812.yaml
 ./poc/cve/CVE-2018-15818-bdb2c2d940eda40583e2f96af2946c0b.yaml
 ./poc/cve/CVE-2018-15818.yaml
@@ -45702,6 +45705,7 @@
 ./poc/cve/CVE-2018-18069_6.yaml
 ./poc/cve/CVE-2018-18069_9.yaml
 ./poc/cve/CVE-2018-18084.yaml
+./poc/cve/CVE-2018-18264-3431.yaml
 ./poc/cve/CVE-2018-18264-3433.yaml
 ./poc/cve/CVE-2018-18264-3435.yaml
 ./poc/cve/CVE-2018-18264.yaml
@@ -46370,6 +46374,7 @@
 ./poc/cve/CVE-2018-3167-3531.yaml
 ./poc/cve/CVE-2018-3167-3532.yaml
 ./poc/cve/CVE-2018-3167-3532_1.yaml
+./poc/cve/CVE-2018-3167-3533.yaml
 ./poc/cve/CVE-2018-3167-3535.yaml
 ./poc/cve/CVE-2018-3167-3535_1.yaml
 ./poc/cve/CVE-2018-3167-3536.yaml
@@ -47862,6 +47867,7 @@
 ./poc/cve/CVE-2019-14312-3839.yaml
 ./poc/cve/CVE-2019-14312-3841.yaml
 ./poc/cve/CVE-2019-14312-3841_1.yaml
+./poc/cve/CVE-2019-14312-3843.yaml
 ./poc/cve/CVE-2019-14312-3844.yaml
 ./poc/cve/CVE-2019-14312.yaml
 ./poc/cve/CVE-2019-14312_1.yaml
@@ -50238,6 +50244,7 @@
 ./poc/cve/CVE-2019-7238 2.yaml
 ./poc/cve/CVE-2019-7238-4204.yaml
 ./poc/cve/CVE-2019-7238-4204_1.yaml
+./poc/cve/CVE-2019-7238-4206.yaml
 ./poc/cve/CVE-2019-7238-4207.yaml
 ./poc/cve/CVE-2019-7238.yaml
 ./poc/cve/CVE-2019-7238_1.yaml
@@ -50584,6 +50591,7 @@
 ./poc/cve/CVE-2019-9670-4304.yaml
 ./poc/cve/CVE-2019-9670-4304_1.yaml
 ./poc/cve/CVE-2019-9670-4305.yaml
+./poc/cve/CVE-2019-9670-4306.yaml
 ./poc/cve/CVE-2019-9670-4307.yaml
 ./poc/cve/CVE-2019-9670.yaml
 ./poc/cve/CVE-2019-9670_1.yaml
@@ -50747,6 +50755,7 @@
 ./poc/cve/CVE-2020-10196-popup_builder-0d8a8aa7-8344-4ca7-8194-9bc679d18661.yaml
 ./poc/cve/CVE-2020-10196.yaml
 ./poc/cve/CVE-2020-10196_2.yaml
+./poc/cve/CVE-2020-10199-4350.yaml
 ./poc/cve/CVE-2020-10199.yaml
 ./poc/cve/CVE-2020-10199_1.yaml
 ./poc/cve/CVE-2020-10199_2.yaml
@@ -50758,6 +50767,7 @@
 ./poc/cve/CVE-2020-10204.yaml
 ./poc/cve/CVE-2020-10204_1.yaml
 ./poc/cve/CVE-2020-10212.yaml
+./poc/cve/CVE-2020-10220-4354.yaml
 ./poc/cve/CVE-2020-10220.yaml
 ./poc/cve/CVE-2020-10220_1.yaml
 ./poc/cve/CVE-2020-10220_2.yaml
@@ -50984,6 +50994,7 @@
 ./poc/cve/CVE-2020-11516-contact_form_7_datepicker-a6da4cf6-4b3b-4015-9106-b2a4467f34f7.yaml
 ./poc/cve/CVE-2020-11516_1.yaml
 ./poc/cve/CVE-2020-11516_2.yaml
+./poc/cve/CVE-2020-11529-4406.yaml
 ./poc/cve/CVE-2020-11529-4407.yaml
 ./poc/cve/CVE-2020-11529-4408.yaml
 ./poc/cve/CVE-2020-11529.yaml
@@ -51034,6 +51045,7 @@
 ./poc/cve/CVE-2020-11673_2.yaml
 ./poc/cve/CVE-2020-11673_3.yaml
 ./poc/cve/CVE-2020-11710-4421.yaml
+./poc/cve/CVE-2020-11710-4422.yaml
 ./poc/cve/CVE-2020-11710-4423.yaml
 ./poc/cve/CVE-2020-11710-4424.yaml
 ./poc/cve/CVE-2020-11710.yaml
@@ -51069,6 +51081,7 @@
 ./poc/cve/CVE-2020-11738-4426.yaml
 ./poc/cve/CVE-2020-11738-4426_1.yaml
 ./poc/cve/CVE-2020-11738-4428.yaml
+./poc/cve/CVE-2020-11738-4429.yaml
 ./poc/cve/CVE-2020-11738-564f05a961c81fb8d01fd0af4cb341d9.yaml
 ./poc/cve/CVE-2020-11738-duplicator-f9ae9aba-fa0e-4a3d-a970-e45216685cc0.yaml
 ./poc/cve/CVE-2020-11738-duplicator_pro-f9ae9aba-fa0e-4a3d-a970-e45216685cc0.yaml
@@ -51830,6 +51843,7 @@
 ./poc/cve/CVE-2020-14962_3.yaml
 ./poc/cve/CVE-2020-14973.yaml
 ./poc/cve/CVE-2020-14989.yaml
+./poc/cve/CVE-2020-15004-4587.yaml
 ./poc/cve/CVE-2020-15004.yaml
 ./poc/cve/CVE-2020-15004_3.yaml
 ./poc/cve/CVE-2020-15018.yaml
@@ -52112,6 +52126,7 @@
 ./poc/cve/CVE-2020-17518-4686.yaml
 ./poc/cve/CVE-2020-17518-4686_1.yaml
 ./poc/cve/CVE-2020-17518-4687.yaml
+./poc/cve/CVE-2020-17518-4688.yaml
 ./poc/cve/CVE-2020-17518.yaml
 ./poc/cve/CVE-2020-17518_1.yaml
 ./poc/cve/CVE-2020-17518_2.yaml
@@ -52565,6 +52580,7 @@
 ./poc/cve/CVE-2020-23575-4779.yaml
 ./poc/cve/CVE-2020-23575-4780.yaml
 ./poc/cve/CVE-2020-23575-4781.yaml
+./poc/cve/CVE-2020-23575-4781_1.yaml
 ./poc/cve/CVE-2020-23575-4782.yaml
 ./poc/cve/CVE-2020-23575.yaml
 ./poc/cve/CVE-2020-23575_1.yaml
@@ -52842,6 +52858,7 @@
 ./poc/cve/CVE-2020-24949-4849.yaml
 ./poc/cve/CVE-2020-24949-4850.yaml
 ./poc/cve/CVE-2020-24949-4850_1.yaml
+./poc/cve/CVE-2020-24949-4851.yaml
 ./poc/cve/CVE-2020-24949-4852.yaml
 ./poc/cve/CVE-2020-24949.yaml
 ./poc/cve/CVE-2020-24949_2.yaml
@@ -53441,6 +53458,7 @@
 ./poc/cve/CVE-2020-29172_1.yaml
 ./poc/cve/CVE-2020-29172_2.yaml
 ./poc/cve/CVE-2020-29214.yaml
+./poc/cve/CVE-2020-29227-4998.yaml
 ./poc/cve/CVE-2020-29227-5000.yaml
 ./poc/cve/CVE-2020-29227-5001.yaml
 ./poc/cve/CVE-2020-29227.yaml
@@ -54363,6 +54381,7 @@
 ./poc/cve/CVE-2020-37227-hs_brand_logo_slider-958a036e-2893-40c2-a542-7a33c12161e3.yaml
 ./poc/cve/CVE-2020-37235-wibar-c30b3958-8a61-4460-a072-eac1010c07b3.yaml
 ./poc/cve/CVE-2020-37244-membership_by_supsystic-d4d5b553-141c-4d3e-b435-41753e3580df.yaml
+./poc/cve/CVE-2020-3952-5127.yaml
 ./poc/cve/CVE-2020-3952.yaml
 ./poc/cve/CVE-2020-3952_4.yaml
 ./poc/cve/CVE-2020-3976.yaml
@@ -54975,6 +54994,7 @@
 ./poc/cve/CVE-2020-8163 2.yaml
 ./poc/cve/CVE-2020-8163-5284.yaml
 ./poc/cve/CVE-2020-8163-5284_1.yaml
+./poc/cve/CVE-2020-8163-5286.yaml
 ./poc/cve/CVE-2020-8163-5287.yaml
 ./poc/cve/CVE-2020-8163-5288.yaml
 ./poc/cve/CVE-2020-8163.yaml
@@ -55161,6 +55181,7 @@
 ./poc/cve/CVE-2020-8771_4.yaml
 ./poc/cve/CVE-2020-8771_5.yaml
 ./poc/cve/CVE-2020-8771_9.yaml
+./poc/cve/CVE-2020-8772-5340.yaml
 ./poc/cve/CVE-2020-8772-67fba856ca1071cda5581a66ca1ff7a1.yaml
 ./poc/cve/CVE-2020-8772-my.yaml
 ./poc/cve/CVE-2020-8772.yaml
@@ -56128,6 +56149,7 @@
 ./poc/cve/CVE-2021-22873-3.yaml
 ./poc/cve/CVE-2021-22873-4.yaml
 ./poc/cve/CVE-2021-22873-5.yaml
+./poc/cve/CVE-2021-22873-5604.yaml
 ./poc/cve/CVE-2021-22873-5606_1.yaml
 ./poc/cve/CVE-2021-22873-5607.yaml
 ./poc/cve/CVE-2021-22873-5608.yaml
@@ -57391,6 +57413,7 @@
 ./poc/cve/CVE-2021-24340-5706.yaml
 ./poc/cve/CVE-2021-24340-5709.yaml
 ./poc/cve/CVE-2021-24340-5709_1.yaml
+./poc/cve/CVE-2021-24340-5710.yaml
 ./poc/cve/CVE-2021-24340-5712.yaml
 ./poc/cve/CVE-2021-24340-5712_1.yaml
 ./poc/cve/CVE-2021-24340-89a5147a21a49ef24bc64f6915540640.yaml
@@ -62209,7 +62232,6 @@
 ./poc/cve/CVE-2021-32305_3.yaml
 ./poc/cve/CVE-2021-32305_4.yaml
 ./poc/cve/CVE-2021-3239.yaml
-./poc/cve/CVE-2021-32478.yaml
 ./poc/cve/CVE-2021-32605.yaml
 ./poc/cve/CVE-2021-32615.yaml
 ./poc/cve/CVE-2021-32618-6138.yaml
@@ -64391,6 +64413,7 @@
 ./poc/cve/CVE-2021-42112.yaml
 ./poc/cve/CVE-2021-42183.yaml
 ./poc/cve/CVE-2021-42183_1.yaml
+./poc/cve/CVE-2021-42192(1).yaml
 ./poc/cve/CVE-2021-42192.yaml
 ./poc/cve/CVE-2021-42192_1.yaml
 ./poc/cve/CVE-2021-42192_2.yaml
@@ -68294,6 +68317,7 @@
 ./poc/cve/CVE-2022-1903_3.yaml
 ./poc/cve/CVE-2022-1903_4.yaml
 ./poc/cve/CVE-2022-1903_5.yaml
+./poc/cve/CVE-2022-1904(1).yaml
 ./poc/cve/CVE-2022-1904-53fe398074a199915cc38081c8fa73e6.yaml
 ./poc/cve/CVE-2022-1904-easy_pricing_tables-55b08fca-65af-4535-aa94-a9bfaef67b4c.yaml
 ./poc/cve/CVE-2022-1904.yaml
@@ -70808,7 +70832,6 @@
 ./poc/cve/CVE-2022-29303_2.yaml
 ./poc/cve/CVE-2022-29303_3.yaml
 ./poc/cve/CVE-2022-29303_4.yaml
-./poc/cve/CVE-2022-29316.yaml
 ./poc/cve/CVE-2022-2933-0mk_shortener-3b798c64-3434-427d-b578-5abbdac8cd0e.yaml
 ./poc/cve/CVE-2022-2933-f5e6a7a570f5c7f71a3880029fa4ebf1.yaml
 ./poc/cve/CVE-2022-2933_1.yaml
@@ -71468,7 +71491,6 @@
 ./poc/cve/CVE-2022-31678.yaml
 ./poc/cve/CVE-2022-31704.yaml
 ./poc/cve/CVE-2022-31706.yaml
-./poc/cve/CVE-2022-31711.yaml
 ./poc/cve/CVE-2022-31793_1.yaml
 ./poc/cve/CVE-2022-31793_2.yaml
 ./poc/cve/CVE-2022-31793_3.yaml
@@ -127400,7 +127422,6 @@
 ./poc/cve/CVE-2025-25257.yaml
 ./poc/cve/CVE-2025-2526-streamit-057abffb-1c52-49ca-8791-ca44f0c5a011.yaml
 ./poc/cve/CVE-2025-2526.yaml
-./poc/cve/CVE-2025-25291.yaml
 ./poc/cve/CVE-2025-25296.yaml
 ./poc/cve/CVE-2025-2537-auto_thickbox-59ea7390-3587-4fce-b267-bf525dbe3e27.yaml
 ./poc/cve/CVE-2025-2537-nextgen_gallery-59ea7390-3587-4fce-b267-bf525dbe3e27.yaml
@@ -128959,7 +128980,6 @@
 ./poc/cve/CVE-2025-30874.yaml
 ./poc/cve/CVE-2025-30875.yaml
 ./poc/cve/CVE-2025-30876-quick_adsense_reloaded-7e61a7ae-b9c9-44ca-81b7-db8323ee66a3.yaml
-./poc/cve/CVE-2025-30876.yaml
 ./poc/cve/CVE-2025-30877-quiz_cat-f6ef2976-0fae-4b8f-b63a-7de7390cbd00.yaml
 ./poc/cve/CVE-2025-30877.yaml
 ./poc/cve/CVE-2025-30878.yaml
@@ -148177,7 +148197,6 @@
 ./poc/cve/cve-2008-6668-1.yaml
 ./poc/cve/cve-2008-6668-2.yaml
 ./poc/cve/cve-2008-6668.yaml
-./poc/cve/cve-2009-0545-1404.yaml
 ./poc/cve/cve-2009-0545-1405.yaml
 ./poc/cve/cve-2009-0545-1406.yaml
 ./poc/cve/cve-2009-0932-1410.yaml
@@ -148685,7 +148704,6 @@
 ./poc/cve/cve-2014-6308-2405.yaml
 ./poc/cve/cve-2014-6308-2406.yaml
 ./poc/cve/cve-2014-8682-2408.yaml
-./poc/cve/cve-2014-8682-2409.yaml
 ./poc/cve/cve-2014-8682.yaml
 ./poc/cve/cve-2014-8799-2411.yaml
 ./poc/cve/cve-2014-8799-2413.yaml
@@ -148960,7 +148978,6 @@
 ./poc/cve/cve-2017-11512.yaml
 ./poc/cve/cve-2017-11586.yaml
 ./poc/cve/cve-2017-11610-2873.yaml
-./poc/cve/cve-2017-12138-2876.yaml
 ./poc/cve/cve-2017-12138-2878.yaml
 ./poc/cve/cve-2017-12149-2880.yaml
 ./poc/cve/cve-2017-12149-2882.yaml
@@ -149085,7 +149102,6 @@
 ./poc/cve/cve-2017-7391-3059.yaml
 ./poc/cve/cve-2017-7391-3060.yaml
 ./poc/cve/cve-2017-7391.yaml
-./poc/cve/cve-2017-7529-3063.yaml
 ./poc/cve/cve-2017-7529-3064.yaml
 ./poc/cve/cve-2017-7529-3065.yaml
 ./poc/cve/cve-2017-7615-5.yaml
@@ -149245,7 +149261,6 @@
 ./poc/cve/cve-2018-15535-3336.yaml
 ./poc/cve/cve-2018-15535-3337.yaml
 ./poc/cve/cve-2018-15535.yaml
-./poc/cve/cve-2018-15640-3340.yaml
 ./poc/cve/cve-2018-15640-3341.yaml
 ./poc/cve/cve-2018-15640-3342.yaml
 ./poc/cve/cve-2018-15657.yaml
@@ -149295,7 +149310,6 @@
 ./poc/cve/cve-2018-18069-3428.yaml
 ./poc/cve/cve-2018-18069-3430.yaml
 ./poc/cve/cve-2018-18069_1.yaml
-./poc/cve/cve-2018-18264-3431.yaml
 ./poc/cve/cve-2018-18264-3432.yaml
 ./poc/cve/cve-2018-18264-3434.yaml
 ./poc/cve/cve-2018-18323-3439.yaml
@@ -149358,7 +149372,6 @@
 ./poc/cve/cve-2018-2893-3525.yaml
 ./poc/cve/cve-2018-2894-3529.yaml
 ./poc/cve/cve-2018-2894-3530.yaml
-./poc/cve/cve-2018-3167-3533.yaml
 ./poc/cve/cve-2018-3167-3534.yaml
 ./poc/cve/cve-2018-3238-2.yaml
 ./poc/cve/cve-2018-3238.yaml
@@ -149531,7 +149544,6 @@
 ./poc/cve/cve-2019-14251-3837.yaml
 ./poc/cve/cve-2019-14312-3840.yaml
 ./poc/cve/cve-2019-14312-3842.yaml
-./poc/cve/cve-2019-14312-3843.yaml
 ./poc/cve/cve-2019-14322-2.yaml
 ./poc/cve/cve-2019-14322-3845.yaml
 ./poc/cve/cve-2019-14322-3846.yaml
@@ -149744,7 +149756,6 @@
 ./poc/cve/cve-2019-7238-4202.yaml
 ./poc/cve/cve-2019-7238-4203.yaml
 ./poc/cve/cve-2019-7238-4205.yaml
-./poc/cve/cve-2019-7238-4206.yaml
 ./poc/cve/cve-2019-7254-1.yaml
 ./poc/cve/cve-2019-7254-4211.yaml
 ./poc/cve/cve-2019-7254.yaml
@@ -149795,7 +149806,6 @@
 ./poc/cve/cve-2019-9618-4300.yaml
 ./poc/cve/cve-2019-9618.yaml
 ./poc/cve/cve-2019-9670-4302.yaml
-./poc/cve/cve-2019-9670-4306.yaml
 ./poc/cve/cve-2019-9670.yaml
 ./poc/cve/cve-2019-9726-4309.yaml
 ./poc/cve/cve-2019-9726-4310.yaml
@@ -149826,11 +149836,9 @@
 ./poc/cve/cve-2020-10199-4347.yaml
 ./poc/cve/cve-2020-10199-4348.yaml
 ./poc/cve/cve-2020-10199-4349.yaml
-./poc/cve/cve-2020-10199-4350.yaml
 ./poc/cve/cve-2020-10204-4351.yaml
 ./poc/cve/cve-2020-10204-4352.yaml
 ./poc/cve/cve-2020-10204-4353.yaml
-./poc/cve/cve-2020-10220-4354.yaml
 ./poc/cve/cve-2020-10220-4355.yaml
 ./poc/cve/cve-2020-10220-4356.yaml
 ./poc/cve/cve-2020-10546-4358.yaml
@@ -149855,7 +149863,6 @@
 ./poc/cve/cve-2020-11455-4401.yaml
 ./poc/cve/cve-2020-1147-4403.yaml
 ./poc/cve/cve-2020-1147-4405.yaml
-./poc/cve/cve-2020-11529-4406.yaml
 ./poc/cve/cve-2020-11529-4408.yaml
 ./poc/cve/cve-2020-11529-4409.yaml
 ./poc/cve/cve-2020-11529.yaml
@@ -149870,11 +149877,9 @@
 ./poc/cve/cve-2020-11710-4418.yaml
 ./poc/cve/cve-2020-11710-4419.yaml
 ./poc/cve/cve-2020-11710-4420.yaml
-./poc/cve/cve-2020-11710-4422.yaml
 ./poc/cve/cve-2020-11738-2(1).yaml
 ./poc/cve/cve-2020-11738-4427.yaml
 ./poc/cve/cve-2020-11738-4428.yaml
-./poc/cve/cve-2020-11738-4429.yaml
 ./poc/cve/cve-2020-11738-4430.yaml
 ./poc/cve/cve-2020-11853-4432.yaml
 ./poc/cve/cve-2020-11853-4433.yaml
@@ -149966,7 +149971,6 @@
 ./poc/cve/cve-2020-14883-4581.yaml
 ./poc/cve/cve-2020-14883-4583.yaml
 ./poc/cve/cve-2020-14883-4584.yaml
-./poc/cve/cve-2020-15004-4587.yaml
 ./poc/cve/cve-2020-15004-4588.yaml
 ./poc/cve/cve-2020-15004-4589.yaml
 ./poc/cve/cve-2020-15050-4590.yaml
@@ -150022,7 +150026,6 @@
 ./poc/cve/cve-2020-17506-4681.yaml
 ./poc/cve/cve-2020-17506-4683.yaml
 ./poc/cve/cve-2020-17518-4685.yaml
-./poc/cve/cve-2020-17518-4688.yaml
 ./poc/cve/cve-2020-17518.yaml
 ./poc/cve/cve-2020-17519-4689.yaml
 ./poc/cve/cve-2020-17519-4690.yaml
@@ -150084,7 +150087,6 @@
 ./poc/cve/cve-2020-23015.yaml
 ./poc/cve/cve-2020-23517-4774.yaml
 ./poc/cve/cve-2020-23517-4777.yaml
-./poc/cve/cve-2020-23575-4781.yaml
 ./poc/cve/cve-2020-23575.yaml
 ./poc/cve/cve-2020-23972-1(1).yaml
 ./poc/cve/cve-2020-23972-2(1).yaml
@@ -150124,7 +150126,6 @@
 ./poc/cve/cve-2020-24765-4843.yaml
 ./poc/cve/cve-2020-24912.yaml
 ./poc/cve/cve-2020-24949-4848.yaml
-./poc/cve/cve-2020-24949-4851.yaml
 ./poc/cve/cve-2020-25078-4854.yaml
 ./poc/cve/cve-2020-25078-4856.yaml
 ./poc/cve/cve-2020-25078-4858.yaml
@@ -150196,7 +150197,6 @@
 ./poc/cve/cve-2020-29164-4992.yaml
 ./poc/cve/cve-2020-29164-4994.yaml
 ./poc/cve/cve-2020-29164-4997.yaml
-./poc/cve/cve-2020-29227-4998.yaml
 ./poc/cve/cve-2020-29227-4999.yaml
 ./poc/cve/cve-2020-29395-5002.yaml
 ./poc/cve/cve-2020-29395-5004.yaml
@@ -150268,7 +150268,6 @@
 ./poc/cve/cve-2020-36365-5126.yaml
 ./poc/cve/cve-2020-36365.yaml
 ./poc/cve/cve-2020-36510.yaml
-./poc/cve/cve-2020-3952-5127.yaml
 ./poc/cve/cve-2020-3952-5128.yaml
 ./poc/cve/cve-2020-3952-5129.yaml
 ./poc/cve/cve-2020-4038-5130.yaml
@@ -150367,7 +150366,6 @@
 ./poc/cve/cve-2020-8163-5282.yaml
 ./poc/cve/cve-2020-8163-5283.yaml
 ./poc/cve/cve-2020-8163-5285.yaml
-./poc/cve/cve-2020-8163-5286.yaml
 ./poc/cve/cve-2020-8163.yaml
 ./poc/cve/cve-2020-8191-5290.yaml
 ./poc/cve/cve-2020-8193-5296.yaml
@@ -150398,7 +150396,6 @@
 ./poc/cve/cve-2020-8654.yaml
 ./poc/cve/cve-2020-8771-5337.yaml
 ./poc/cve/cve-2020-8771.yaml
-./poc/cve/cve-2020-8772-5340.yaml
 ./poc/cve/cve-2020-8772-5341.yaml
 ./poc/cve/cve-2020-8772-5342.yaml
 ./poc/cve/cve-2020-8772.yaml
@@ -150579,7 +150576,6 @@
 ./poc/cve/cve-2021-22205-5597.yaml
 ./poc/cve/cve-2021-22214-5602.yaml
 ./poc/cve/cve-2021-22873-5(1).yaml
-./poc/cve/cve-2021-22873-5604.yaml
 ./poc/cve/cve-2021-22873-5605.yaml
 ./poc/cve/cve-2021-22873-5606.yaml
 ./poc/cve/cve-2021-22873-6(1).yaml
@@ -150646,7 +150642,6 @@
 ./poc/cve/cve-2021-24335.yaml
 ./poc/cve/cve-2021-24340-5707.yaml
 ./poc/cve/cve-2021-24340-5708.yaml
-./poc/cve/cve-2021-24340-5710.yaml
 ./poc/cve/cve-2021-24340-5711.yaml
 ./poc/cve/cve-2021-24342-5714.yaml
 ./poc/cve/cve-2021-24342.yaml
@@ -151054,7 +151049,7 @@
 ./poc/cve/cve-2021-37833-6297.yaml
 ./poc/cve/cve-2021-37833.yaml
 ./poc/cve/cve-2021-37859.yaml
-./poc/cve/cve-2021-38314-2.yaml
+./poc/cve/cve-2021-38314-2(1).yaml
 ./poc/cve/cve-2021-38314-6298.yaml
 ./poc/cve/cve-2021-38314-6299.yaml
 ./poc/cve/cve-2021-38314.yaml
@@ -151177,7 +151172,6 @@
 ./poc/cve/cve-2021-42063-6490.yaml
 ./poc/cve/cve-2021-42063-6491.yaml
 ./poc/cve/cve-2021-42071.yaml
-./poc/cve/cve-2021-42192.yaml
 ./poc/cve/cve-2021-42237-6498.yaml
 ./poc/cve/cve-2021-42237-6500.yaml
 ./poc/cve/cve-2021-42258-6502.yaml
@@ -151302,7 +151296,6 @@
 ./poc/cve/cve-2022-1598-6654.yaml
 ./poc/cve/cve-2022-1598.yaml
 ./poc/cve/cve-2022-1713-6656.yaml
-./poc/cve/cve-2022-1904.yaml
 ./poc/cve/cve-2022-21371-6658.yaml
 ./poc/cve/cve-2022-21371.yaml
 ./poc/cve/cve-2022-2187(1).yaml
@@ -154486,7 +154479,7 @@
 ./poc/detect/citrix_detect.yaml
 ./poc/detect/ckan-detect.yaml
 ./poc/detect/clamav-detect.yaml
-./poc/detect/clamav-detect_1_1.yaml
+./poc/detect/clamav-detect_1.yaml
 ./poc/detect/clamav-detect_2.yaml
 ./poc/detect/cleo-detect.yaml
 ./poc/detect/cleo-detect_1.yaml
@@ -157423,7 +157416,7 @@
 ./poc/drupal/drupal_module-entity_form_steps-cross-site-scripting.yaml
 ./poc/drupal/drupal_module-entity_print-multiple-issues_1.yaml
 ./poc/drupal/drupal_module-entity_ref_tab_formatter-cross-site-scripting.yaml
-./poc/drupal/drupal_module-entity_reference_tree-cross-site-scripting_1.yaml
+./poc/drupal/drupal_module-entity_reference_tree-cross-site-scripting.yaml
 ./poc/drupal/drupal_module-esign-cross-site-scripting_1.yaml
 ./poc/drupal/drupal_module-eu_cookie_compliance-cross-site-scripting.yaml
 ./poc/drupal/drupal_module-examples-remote-code-execution.yaml
@@ -157440,7 +157433,7 @@
 ./poc/drupal/drupal_module-fb_messenger_customer_chat_plugin-access-bypass_1.yaml
 ./poc/drupal/drupal_module-feedback_collect-cross-site-scripting-.yaml
 ./poc/drupal/drupal_module-field_slideshow-cross-site-scripting.yaml
-./poc/drupal/drupal_module-file_chooser_field-multiple-issues_2.yaml
+./poc/drupal/drupal_module-file_chooser_field-multiple-issues.yaml
 ./poc/drupal/drupal_module-file_entity-multiple-issues.yaml
 ./poc/drupal/drupal_module-filefield_paths-access-bypass.yaml
 ./poc/drupal/drupal_module-filefield_paths-remote-code-execution.yaml
@@ -164119,7 +164112,7 @@
 ./poc/javascript/js_composer-f872aa5d803bd612886643675c3c721c.yaml
 ./poc/javascript/js_composer-plugin-d41d8cd98f00b204e9800998ecf8427e.yaml
 ./poc/javascript/js_composer-plugin.yaml
-./poc/javascript/js_composer_1.yaml
+./poc/javascript/js_composer.yaml
 ./poc/javascript/js_composer_2.yaml
 ./poc/javascript/js_css_script_optimizer-fb863896-5a5a-4c65-b2a5-0901de7961f2.yaml
 ./poc/javascript/js_jobs-0131921b-6f60-4da1-b5d9-d44a33d35cae.yaml
@@ -164190,7 +164183,7 @@
 ./poc/javascript/jsapi-ticket-json_1_1.yaml
 ./poc/javascript/jsapi-ticket-json_2.yaml
 ./poc/javascript/jsapi-ticket-json_3.yaml
-./poc/javascript/jsbe.yaml
+./poc/javascript/jsbe_1.yaml
 ./poc/javascript/jsconfig-json.yaml
 ./poc/javascript/jsdelivr-csp-bypass.yaml
 ./poc/javascript/jsdelivr-csp-bypass_2.yaml
@@ -165005,13 +164998,13 @@
 ./poc/laravel/laravel-filemanager-lfi-8589.yaml
 ./poc/laravel/laravel-filemanager-lfi.yaml
 ./poc/laravel/laravel-filemanager-lfi_2.yaml
+./poc/laravel/laravel-filemanager.yaml
 ./poc/laravel/laravel-filemanager_1.yaml
-./poc/laravel/laravel-filemanager_2.yaml
 ./poc/laravel/laravel-framework.yaml
 ./poc/laravel/laravel-horizon-unauth.yaml
 ./poc/laravel/laravel-horizon-unauth_1.yaml
 ./poc/laravel/laravel-ignition-log-viewer.yaml
-./poc/laravel/laravel-ignition-xss-8592.yaml
+./poc/laravel/laravel-ignition-xss-8592_1.yaml
 ./poc/laravel/laravel-ignition-xss-8593_1.yaml
 ./poc/laravel/laravel-ignition-xss_1.yaml
 ./poc/laravel/laravel-ignition-xss_2.yaml
@@ -169993,8 +169986,8 @@
 ./poc/microsoft/samsung-printer-default-login_3.yaml
 ./poc/microsoft/samsung-printer-detect-9993_1.yaml
 ./poc/microsoft/samsung-printer-detect-9994.yaml
+./poc/microsoft/samsung-printer-detect.yaml
 ./poc/microsoft/samsung-printer-detect_1.yaml
-./poc/microsoft/samsung-printer-detect_2.yaml
 ./poc/microsoft/samsung-printer-detect_3.yaml
 ./poc/microsoft/samsung-printer-detect_4.yaml
 ./poc/microsoft/samsung-shop-csp-bypass.yaml
@@ -204564,7 +204557,6 @@
 ./poc/other/cors-01.yaml
 ./poc/other/cors-preflight-bypass.yaml
 ./poc/other/cors.yaml
-./poc/other/cors_2.yaml
 ./poc/other/corsa-5442f55fd09b4654f4b406fb51d03448.yaml
 ./poc/other/corsa-6d3089d3-8ea4-47f7-bbcd-3408a099ae94.yaml
 ./poc/other/corsa.yaml
@@ -290715,7 +290707,6 @@
 ./poc/sql_injection/apmarketplace-sqlinj_1.yaml
 ./poc/sql_injection/applezeed-sqli.yaml
 ./poc/sql_injection/applezeed-sqli_1.yaml
-./poc/sql_injection/arcade-php-sqli.yaml
 ./poc/sql_injection/assessement-postgresql-template.yaml
 ./poc/sql_injection/asustor-adm-sqli.yaml
 ./poc/sql_injection/avcon-xtgl-name-sqli.yaml
@@ -292222,8 +292213,8 @@
 ./poc/subdomain_takeover/softr-takeover_1.yaml
 ./poc/subdomain_takeover/sprintful-takeover-10494.yaml
 ./poc/subdomain_takeover/sprintful-takeover-10495.yaml
+./poc/subdomain_takeover/sprintful-takeover.yaml
 ./poc/subdomain_takeover/sprintful-takeover_1.yaml
-./poc/subdomain_takeover/sprintful-takeover_2.yaml
 ./poc/subdomain_takeover/sprintful-takeover_3.yaml
 ./poc/subdomain_takeover/squadcast-takeover.yaml
 ./poc/subdomain_takeover/squarespace-takeover.yaml
@@ -308527,10 +308518,10 @@
 ./poc/wordpress/wordpress-user-enum_1.yaml
 ./poc/wordpress/wordpress-user-enum_2.yaml
 ./poc/wordpress/wordpress-user-enumeration-11329.yaml
+./poc/wordpress/wordpress-user-enumeration.yaml
 ./poc/wordpress/wordpress-user-enumeration_1.yaml
 ./poc/wordpress/wordpress-user-enumeration_2.yaml
 ./poc/wordpress/wordpress-user-enumeration_3.yaml
-./poc/wordpress/wordpress-user-enumeration_4.yaml
 ./poc/wordpress/wordpress-user-role-editor.yaml
 ./poc/wordpress/wordpress-userfeedback-lite.yaml
 ./poc/wordpress/wordpress-users-8f130e01fe79277e477c686f6f80b3f9.yaml
