@@ -1,20 +1,16 @@
 id: styleci-yml-disclosure
-
 info:
   name: StyleCi Yaml File Disclosure
   author: DhiyaneshDk
   severity: info
   metadata:
-    max-request: 1
     verified: true
     shodan-query: ".styleci.yml"
-  tags: config,exposure,devops,files
-
-http:
+  tags: config,exposure,devops
+requests:
   - method: GET
     path:
       - "{{BaseURL}}/.styleci.yml"
-
     matchers-condition: and
     matchers:
       - type: word
@@ -23,7 +19,6 @@ http:
           - "preset"
           - "disabled"
         condition: and
-
       - type: status
         status:
           - 200

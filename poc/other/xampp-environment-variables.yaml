@@ -4,9 +4,11 @@ info:
   name: XAMPP Environment Variables Exposure
   author: melbadry9,DhiyaneshDK
   severity: low
-  tags: exposure,xampp
+  tags: exposure,xampp,files
+  metadata:
+    max-request: 1
 
-requests:
+http:
   - method: GET
     path:
       - "{{BaseURL}}/cgi-bin/printenv.pl"

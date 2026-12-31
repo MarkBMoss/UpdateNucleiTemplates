@@ -5,10 +5,11 @@ info:
   author: dhiyaneshDK
   severity: info
   metadata:
+    max-request: 1
     shodan-query: http.title:"Grandstream Device Configuration"
   tags: iot
 
-requests:
+http:
   - method: GET
     path:
       - "{{BaseURL}}"

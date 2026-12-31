@@ -5,8 +5,10 @@ info:
   author: geeknik
   severity: high
   tags: xxe,generic,blind
+  metadata:
+    max-request: 1
 
-requests:
+http:
   - raw:
       - |
         POST / HTTP/1.1

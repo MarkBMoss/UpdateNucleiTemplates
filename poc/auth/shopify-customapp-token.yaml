@@ -1,25 +1,30 @@
-id: shopify-customapp-token
-
 info:
-  name: Shopify Access Token (Custom App)
-  author: DhiyaneshDK
-  severity: info
-  reference:
-    - https://github.com/praetorian-inc/noseyparker/blob/main/data/default/rules/shopify.yml
-    - https://shopify.dev/apps/auth
-    - https://shopify.dev/changelog/app-secret-key-length-has-increased
-  metadata:
-    max-request: 1
-    verified: true
-  tags: shopify,token,exposure
+  id: shopify-customapp-token
+  name: Shopify Custom App Token
+  author: twitter/drfabiocastro
+  description: Template to detect Shopify custom app tokens in code repositories.
+  severity: Low
+  classification:
+    country: any
+    tags:
+      - shopify
+      - token
+      - security
 
-http:
-  - method: GET
-    path:
-      - "{{BaseURL}}"
+  matcher-condition: or
 
-    extractors:
-      - type: regex
-        part: body
-        regex:
-          - '\b(shpca_[a-fA-F0-9]{32})\b'
+  requests:
+      method: GET
+      path: 
+        - "/"
+      description: Attempt to access the repository's main page
+
+  matchers:
+    - pattern: "\b(shpca_[a-fA-F0-9]{32})\b"
+      type: body
+      description: Shopify custom app token found in source code
+      
+  response:
+    - status: 
+      - 200
+      description: Successful response from server

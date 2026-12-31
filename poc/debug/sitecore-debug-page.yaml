@@ -5,10 +5,11 @@ info:
   author: dhiyaneshDK
   severity: low
   metadata:
+    max-request: 1
     shodan-query: http.title:"Welcome to Sitecore"
   tags: debug,sitecore
 
-requests:
+http:
   - method: GET
     path:
       - "{{BaseURL}}/sitecore/'"

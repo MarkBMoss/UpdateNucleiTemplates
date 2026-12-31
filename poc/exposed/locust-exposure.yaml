@@ -5,12 +5,11 @@ info:
   author: DhiyaneshDK
   severity: medium
   metadata:
-    max-request: 1
     verified: true
     shodan-query: title:"Locust"
   tags: exposure,locust,misconfig
 
-http:
+requests:
   - method: GET
     path:
       - '{{BaseURL}}'
@@ -23,11 +22,9 @@ http:
           - '<title>Locust</title>'
 
       - type: word
-        part: body
+        part: header
         words:
-          - 'locust.js'
-          - 'Charts</a>'
-        condition: or
+          - "text/html"
 
       - type: status
         status:

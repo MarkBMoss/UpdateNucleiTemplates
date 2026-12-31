@@ -5,8 +5,10 @@ info:
   author: pikpikcu
   severity: info
   tags: tech,gitea
+  metadata:
+    max-request: 2
 
-requests:
+http:
   - method: GET
     path:
       - "{{BaseURL}}"
