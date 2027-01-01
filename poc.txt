@@ -45328,6 +45328,7 @@
 ./poc/cve/CVE-2018-15745_2.yaml
 ./poc/cve/CVE-2018-15745_3.yaml
 ./poc/cve/CVE-2018-15756.yaml
+./poc/cve/CVE-2018-15811.yaml
 ./poc/cve/CVE-2018-15812.yaml
 ./poc/cve/CVE-2018-15818-bdb2c2d940eda40583e2f96af2946c0b.yaml
 ./poc/cve/CVE-2018-15818.yaml
@@ -62232,6 +62233,7 @@
 ./poc/cve/CVE-2021-32305_3.yaml
 ./poc/cve/CVE-2021-32305_4.yaml
 ./poc/cve/CVE-2021-3239.yaml
+./poc/cve/CVE-2021-32478.yaml
 ./poc/cve/CVE-2021-32605.yaml
 ./poc/cve/CVE-2021-32615.yaml
 ./poc/cve/CVE-2021-32618-6138.yaml
@@ -70832,6 +70834,7 @@
 ./poc/cve/CVE-2022-29303_2.yaml
 ./poc/cve/CVE-2022-29303_3.yaml
 ./poc/cve/CVE-2022-29303_4.yaml
+./poc/cve/CVE-2022-29316.yaml
 ./poc/cve/CVE-2022-2933-0mk_shortener-3b798c64-3434-427d-b578-5abbdac8cd0e.yaml
 ./poc/cve/CVE-2022-2933-f5e6a7a570f5c7f71a3880029fa4ebf1.yaml
 ./poc/cve/CVE-2022-2933_1.yaml
@@ -71491,6 +71494,7 @@
 ./poc/cve/CVE-2022-31678.yaml
 ./poc/cve/CVE-2022-31704.yaml
 ./poc/cve/CVE-2022-31706.yaml
+./poc/cve/CVE-2022-31711.yaml
 ./poc/cve/CVE-2022-31793_1.yaml
 ./poc/cve/CVE-2022-31793_2.yaml
 ./poc/cve/CVE-2022-31793_3.yaml
@@ -127422,6 +127426,7 @@
 ./poc/cve/CVE-2025-25257.yaml
 ./poc/cve/CVE-2025-2526-streamit-057abffb-1c52-49ca-8791-ca44f0c5a011.yaml
 ./poc/cve/CVE-2025-2526.yaml
+./poc/cve/CVE-2025-25291.yaml
 ./poc/cve/CVE-2025-25296.yaml
 ./poc/cve/CVE-2025-2537-auto_thickbox-59ea7390-3587-4fce-b267-bf525dbe3e27.yaml
 ./poc/cve/CVE-2025-2537-nextgen_gallery-59ea7390-3587-4fce-b267-bf525dbe3e27.yaml
@@ -141598,6 +141603,7 @@
 ./poc/cve/CVE-2026-146741-redux_framework-14b94874-ccdc-43ef-af26-d59a0f5b8fe8.yaml
 ./poc/cve/CVE-2026-146759-stockpack-d7416405-f8a0-40c4-83ba-c2041886f377.yaml
 ./poc/cve/CVE-2026-1470.yaml
+./poc/cve/CVE-2026-147263-email_log-6edbae4c-7940-432a-bb3a-33efda3facec.yaml
 ./poc/cve/CVE-2026-147295-top_10-90a0daa1-276d-4308-ba2b-839ebfc1fe65.yaml
 ./poc/cve/CVE-2026-147296-spin_wheel-64513d86-b712-47cf-80b3-a2c570686b20.yaml
 ./poc/cve/CVE-2026-147297-zoloblocks-53ecf0f8-8ce5-4e56-a5a9-f7e39f7abc4f.yaml
@@ -142070,6 +142076,7 @@
 ./poc/cve/CVE-2026-15645-powerkit-5b33aa60-ac20-42c3-a3ab-b29ddfe2284a.yaml
 ./poc/cve/CVE-2026-15649-powerkit-f86c6ada-112b-4b1f-b1ac-7dd4920953c8.yaml
 ./poc/cve/CVE-2026-15650-rt_mega_menu-024d5962-0e8f-43cb-90dc-c282a5e436f2.yaml
+./poc/cve/CVE-2026-156503-translatepress_multilingual-56fc4123-f880-4372-9fb9-ba00bb00084b.yaml
 ./poc/cve/CVE-2026-15652-easy_accordion_free-eb0fb0a7-b9f7-42db-b826-fc09090bd817.yaml
 ./poc/cve/CVE-2026-15653-visualizer-914554fd-1525-4925-bce4-2df4a8df5dbf.yaml
 ./poc/cve/CVE-2026-156569.yaml
@@ -157013,12 +157020,12 @@
 ./poc/directory_listing/tongda-path-traversal.yaml
 ./poc/directory_listing/tongda-path-traversal_1.yaml
 ./poc/directory_listing/tongda-path-traversal_2.yaml
+./poc/directory_listing/tpshop-directory-traversal-10820.yaml
 ./poc/directory_listing/tpshop-directory-traversal-10821.yaml
 ./poc/directory_listing/tpshop-directory-traversal-10822.yaml
 ./poc/directory_listing/tpshop-directory-traversal-10822_2.yaml
 ./poc/directory_listing/tpshop-directory-traversal-10823.yaml
 ./poc/directory_listing/tpshop-directory-traversal.yaml
-./poc/directory_listing/tpshop-directory-traversal.yml
 ./poc/directory_listing/tpshop-directory-traversal_1.yaml
 ./poc/directory_listing/tpshop-directory-traversal_2.yaml
 ./poc/directory_listing/weaver-ecology-directory-traversal.yaml
@@ -157689,8 +157696,8 @@
 ./poc/elk/kibana-panel-8485_1.yaml
 ./poc/elk/kibana-panel-8486.yaml
 ./poc/elk/kibana-panel-8487.yaml
+./poc/elk/kibana-panel.yaml
 ./poc/elk/kibana-panel_1.yaml
-./poc/elk/kibana-panel_2.yaml
 ./poc/elk/kibana-panel_3.yaml
 ./poc/elk/kibana-panel_4.yaml
 ./poc/elk/kibana-prototype-pollution.yaml
@@ -162170,7 +162177,7 @@
 ./poc/header/cimy-header-image-rotator-58ef67c03339b2d7a4b4531f1477feda.yaml
 ./poc/header/cimy-header-image-rotator.yaml
 ./poc/header/cimy-header-image-rotator_1.yaml
-./poc/header/cl-body-with-header.yaml
+./poc/header/cl-body-with-header_1.yaml
 ./poc/header/cl-body-without-header_1.yaml
 ./poc/header/clockwork-php-header.yaml
 ./poc/header/cm-header-footer-script-loader.yaml
@@ -165186,7 +165193,7 @@
 ./poc/local_file_inclusion/ad-widget-lfi-124_2.yaml
 ./poc/local_file_inclusion/ad-widget-lfi-125.yaml
 ./poc/local_file_inclusion/ad-widget-lfi-126.yaml
-./poc/local_file_inclusion/ad-widget-lfi_1.yaml
+./poc/local_file_inclusion/ad-widget-lfi.yaml
 ./poc/local_file_inclusion/ad-widget-lfi_2.yaml
 ./poc/local_file_inclusion/ad-widget-lfi_3.yaml
 ./poc/local_file_inclusion/ad-widget-lfi_4.yaml
@@ -258476,6 +258483,7 @@
 ./poc/other/translatepress_multilingual-2f751942-17be-48e5-9ec8-9204b784d45d.yaml
 ./poc/other/translatepress_multilingual-416e39c1-863a-42a1-8c6c-43ea87f29191.yaml
 ./poc/other/translatepress_multilingual-4f4ebf09-b089-4118-a0ee-399243253f9c.yaml
+./poc/other/translatepress_multilingual-56fc4123-f880-4372-9fb9-ba00bb00084b.yaml
 ./poc/other/translatepress_multilingual-571fd575-ff03-465f-9e3c-574e93586396.yaml
 ./poc/other/translatepress_multilingual-5aa613cb-a90b-4444-8066-5781cefda1be.yaml
 ./poc/other/translatepress_multilingual-5ca0e369-45a1-4601-bd9b-33a0bb5ca062.yaml
@@ -285845,6 +285853,7 @@
 ./poc/sql/email_artillery-63af91ef-54ef-4322-9931-a0d29dbd2aec.yaml
 ./poc/sql/email_capture_lead_generation-6d10202f-dba6-4308-9857-a576c63ec6da.yaml
 ./poc/sql/email_encoder_bundle-f77fd946-b3fa-4f5d-87c5-bfdb1ef9cdd4.yaml
+./poc/sql/email_log-6edbae4c-7940-432a-bb3a-33efda3facec.yaml
 ./poc/sql/email_newsletter-74f8af2b-69fb-41db-b978-62709322aed3.yaml
 ./poc/sql/email_posts_to_subscribers-7730d670-d270-4755-bc9a-550498a28edb.yaml
 ./poc/sql/email_posts_to_subscribers-e818a5db-acb7-4b16-80b1-939904e93791.yaml
